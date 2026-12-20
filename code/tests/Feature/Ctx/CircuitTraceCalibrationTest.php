@@ -28,7 +28,7 @@ final class CircuitTraceCalibrationTest extends TestCase
         int $expectedScore,
         array $expectedReasons,
     ): void {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
 
         $this->post($this->completionUrl($attempt), [
             'elapsed_ms' => $elapsedMs,
@@ -52,7 +52,7 @@ final class CircuitTraceCalibrationTest extends TestCase
 
     public function test_circuit_trace_completion_rejects_replay(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $url = $this->completionUrl($attempt);
 
         $this->post($url, [
@@ -78,7 +78,7 @@ final class CircuitTraceCalibrationTest extends TestCase
 
     public function test_circuit_trace_completion_rejects_expired_attempt(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $attempt->forceFill(['expires_at' => now()->subMinute()])->save();
 
         $this->post($this->completionUrl($attempt, now()->addMinute()), [
@@ -154,7 +154,7 @@ final class CircuitTraceCalibrationTest extends TestCase
         ];
     }
 
-    private function attempt(): CtxChallengeAttempt
+    private function createAttempt(): CtxChallengeAttempt
     {
         [$user, $device] = $this->identity();
 

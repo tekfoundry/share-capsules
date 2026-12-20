@@ -20,7 +20,7 @@ final class CargoSortCalibrationTest extends TestCase
 
     public function test_cargo_sort_attempt_renders_from_signed_challenge_page(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
 
         $this->get($this->showUrl($attempt))
             ->assertOk()
@@ -43,7 +43,7 @@ final class CargoSortCalibrationTest extends TestCase
         int $expectedScore,
         array $expectedReasons,
     ): void {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
 
         $this->post($this->completionUrl($attempt), [
             'elapsed_ms' => $elapsedMs,
@@ -68,7 +68,7 @@ final class CargoSortCalibrationTest extends TestCase
 
     public function test_cargo_sort_completion_rejects_replay(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $url = $this->completionUrl($attempt);
         $payload = [
             'elapsed_ms' => 4200,
@@ -92,7 +92,7 @@ final class CargoSortCalibrationTest extends TestCase
 
     public function test_cargo_sort_completion_rejects_expired_attempt(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $attempt->forceFill(['expires_at' => now()->subMinute()])->save();
 
         $this->post($this->completionUrl($attempt, now()->addMinute()), [
@@ -195,7 +195,7 @@ final class CargoSortCalibrationTest extends TestCase
         ];
     }
 
-    private function attempt(): CtxChallengeAttempt
+    private function createAttempt(): CtxChallengeAttempt
     {
         [$user, $device] = $this->identity();
         $now = now();

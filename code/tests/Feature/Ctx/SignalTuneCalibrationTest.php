@@ -20,7 +20,7 @@ final class SignalTuneCalibrationTest extends TestCase
 
     public function test_signal_tune_attempt_renders_from_signed_challenge_page(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
 
         $this->get($this->showUrl($attempt))
             ->assertOk()
@@ -44,7 +44,7 @@ final class SignalTuneCalibrationTest extends TestCase
         int $expectedScore,
         array $expectedReasons,
     ): void {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $target = $this->targetFor((string) $attempt->getKey());
 
         $this->post($this->completionUrl($attempt), [
@@ -71,7 +71,7 @@ final class SignalTuneCalibrationTest extends TestCase
 
     public function test_signal_tune_completion_rejects_replay(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $target = $this->targetFor((string) $attempt->getKey());
         $url = $this->completionUrl($attempt);
 
@@ -98,7 +98,7 @@ final class SignalTuneCalibrationTest extends TestCase
 
     public function test_signal_tune_completion_rejects_expired_attempt(): void
     {
-        $attempt = $this->attempt();
+        $attempt = $this->createAttempt();
         $target = $this->targetFor((string) $attempt->getKey());
         $attempt->forceFill(['expires_at' => now()->subMinute()])->save();
 
@@ -178,7 +178,7 @@ final class SignalTuneCalibrationTest extends TestCase
         ];
     }
 
-    private function attempt(): CtxChallengeAttempt
+    private function createAttempt(): CtxChallengeAttempt
     {
         [$user, $device] = $this->identity();
         $now = now();

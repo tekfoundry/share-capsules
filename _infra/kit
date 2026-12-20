@@ -298,6 +298,16 @@ case "$subcommand" in
     restart) require_env_file; compose_cmd restart "$@" ;;
     ps) require_env_file; compose_cmd ps "$@" ;;
     logs) require_env_file; compose_cmd logs -f "$@" ;;
+    open)
+        require_env_file
+        load_infra_env
+        url="http://localhost:${LARAVEL_APP_PORT:-3003}"
+        if command -v open >/dev/null 2>&1; then
+            open "$url"
+        else
+            echo "Open this URL manually: $url"
+        fi
+        ;;
     shell) require_env_file; compose_cmd exec "${1:-app}" bash ;;
     artisan) require_env_file; run_in_code php artisan "$@" ;;
     composer) require_env_file; run_in_code composer "$@" ;;
@@ -320,6 +330,7 @@ Commands:
   restart             Restart running services
   ps                  Show container status
   logs [service]      Follow logs
+  open                Open the local Laravel app in a browser
   shell [service]     Open a container shell (default: app)
   artisan ...         Run Laravel Artisan in the app container
   composer ...        Run Composer in the app container

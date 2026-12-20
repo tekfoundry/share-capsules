@@ -4,10 +4,10 @@ This directory contains the reproducible local development infrastructure for Sh
 
 ## Services
 
-- `app`: PHP 8.4, Composer 2, Node 24, Laravel, and Vite
-- `mysql`: MySQL 8.4 with persistent local data
-- `redis`: Redis 7.4 with append-only persistence
-- `mailpit`: local SMTP capture and browser UI
+- `app`: PHP 8.4.29, Composer 2.11.4, Node 24.24.0, Laravel, and Vite
+- `mysql`: MySQL 8.4 LTS with persistent local data
+- `redis`: Redis 7.4.12 with append-only persistence
+- `mailpit`: Mailpit `latest` local SMTP capture and browser UI (shared tag with ZAPL, TekCasts, and TekFoundry)
 - `workers`: optional Laravel queue workers
 - `scheduler`: optional Laravel scheduler
 - `broker`: optional isolated Key Broker runtime with broker-only routes, credentials, database, and audit output
@@ -38,16 +38,20 @@ Then run from the repository root:
 The default endpoints are:
 
 - Laravel: `http://localhost:3003`
-- Vite: `http://localhost:5174`
+- Vite: `http://localhost:5175`
 - Key Broker: `http://localhost:3004`
-- MySQL: `127.0.0.1:3308`
+- MySQL: `127.0.0.1:3309`
 - Redis: `127.0.0.1:6380`
 
 Laravel web sessions use MySQL so account holders can inspect and revoke individual sessions reliably. Redis remains the local queue, cache, and rate-limit store.
-- Mailpit SMTP: `127.0.0.1:1026`
-- Mailpit UI: `http://localhost:8026`
+- Mailpit SMTP: `127.0.0.1:1029`
+- Mailpit UI: `http://localhost:8029`
 
 All ports and development credentials are configurable in `_infra/.env`.
+Host-published ports bind to `127.0.0.1`. The Compose project name is
+`sharecapsules`, and app-family services reuse the tagged
+`sharecapsules-php-dev` image. Set `PHP_IMAGE_TAG` in `_infra/.env` when
+changing the PHP runtime tag.
 
 ## Commands
 
@@ -57,6 +61,7 @@ All ports and development credentials are configurable in `_infra/.env`.
 ./_infra/kit restart
 ./_infra/kit ps
 ./_infra/kit logs app
+./_infra/kit open
 ./_infra/kit shell
 ./_infra/kit artisan migrate
 ./_infra/kit artisan passport:keys
