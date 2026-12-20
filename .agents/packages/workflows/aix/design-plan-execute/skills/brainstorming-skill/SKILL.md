@@ -1,6 +1,9 @@
 ---
 name: brainstorming-skill
-description: Run project-grounded brainstorming sessions that produce approved and in-flight ideas in `_docs/ideas.md`.
+description: Run project-grounded brainstorming sessions that produce approved and in-flight ideas in `_docs/ideas.md`. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Brainstorming Skill
@@ -20,12 +23,39 @@ does not create, activate, execute, or complete workflow plans. When the
 developer chooses one approved idea for implementation planning, route that
 idea through `plan-create`.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 This skill owns the brainstorming procedure and the `_docs/ideas.md`
 checkpoint. Product strategy judgment belongs in a role when the project has
-one installed. If `.agents/roles/product-strategist.md` exists and the session
+one installed. If `.agents/roles/product-owner/ROLE.md` exists and the session
 needs vision, audience, value, scope, tradeoff, or sequencing judgment, use
 `delegate-to-role` or a bounded prompt-overlay delegation to
-`product-strategist`, then fold the returned evidence into the idea list. If
+`product-owner`, then fold the returned evidence into the idea list. If
 that role is not installed, continue with the standalone procedure below and
 ask concise product-vision questions yourself.
 
@@ -58,8 +88,8 @@ implementation plan.
    - Inspect relevant source layout and marketing artifacts such as README
      files when they may reveal gaps or stale messaging.
 3. Bring in product strategy when it would improve the session.
-   - If `.agents/roles/product-strategist.md` is installed, delegate a bounded
-     product-strategy pass for audience, user problem, product value, scope,
+   - If `.agents/roles/product-owner/ROLE.md` is installed, delegate a bounded
+     product-owner pass for audience, user problem, product value, scope,
      tradeoffs, sequencing, and open questions.
    - Keep the parent brainstorming context responsible for `_docs/ideas.md`,
      approval rules, file edits, and final session output.
@@ -76,7 +106,7 @@ implementation plan.
 5. Generate an in-flight idea list.
    - Include useful existing in-flight ideas.
    - Preserve approved ideas unless the developer asks to revisit them.
-   - Add new candidates grounded in the project review, product-strategy
+   - Add new candidates grounded in the project review, product-owner
      evidence, and research.
 6. Checkpoint the session before review.
    - Create or update `_docs/ideas.md` as soon as the first useful in-flight
@@ -153,7 +183,7 @@ prioritization changes the order.
 ## Prioritization
 
 Prioritize approved ideas by practical value-to-effort. When a
-`product-strategist` delegation was used, base prioritization on that returned
+`product-owner` delegation was used, base prioritization on that returned
 evidence. Otherwise use the lightweight standalone factors below:
 
 1. likely business or developer value

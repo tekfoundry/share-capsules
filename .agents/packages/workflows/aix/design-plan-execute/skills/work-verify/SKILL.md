@@ -1,6 +1,9 @@
 ---
 name: work-verify
-description: Select and run targeted verification for a change, then report results, gaps, and whether plan success criteria are satisfied. Use when a user asks to verify work or validate a phase.
+description: Select and run targeted verification for a change, then report results, gaps, and whether plan success criteria are satisfied. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Work Verify
@@ -8,14 +11,47 @@ description: Select and run targeted verification for a change, then report resu
 Verify changed behavior from the smallest relevant checks outward. Passing
 commands alone do not establish that plan success criteria are complete.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Role Collaboration
+
+For PM-routed work, inspect the complete host/tool registry, including
+deferred tools, before dispatch. Native delegation is required. An unknown or
+unavailable required capability blocks parent-session and prompt-overlay
+fallback. The prompt-overlay options below apply only to direct non-PM use,
+bootstrap before PM activation, or explicit developer override.
 
 `work-verify` owns check selection, command execution, verification evidence,
 and the final verification report. Roles can supply bounded specialist
 judgment, but they do not own command execution, plan status, or the decision
 to accept residual risk.
 
-When `.agents/roles/security-engineer.md` exists and the changed behavior is
+When `.agents/roles/security-engineer/ROLE.md` exists and the changed behavior is
 security-sensitive, use `delegate-to-role` or a prompt-overlay delegation to
 request a bounded security-verification pass. Good triggers include trust
 boundaries, secrets, authentication, authorization, permissions, dependency or
@@ -29,7 +65,7 @@ require `security-engineer` for direct use. If the role is unavailable or the
 host cannot delegate, continue verification yourself by checking the same
 security-sensitive behavior and failure paths.
 
-When `.agents/roles/quality-engineer.md` exists and the verification choice or
+When `.agents/roles/quality-engineer/ROLE.md` exists and the verification choice or
 evidence has meaningful quality risk, use `delegate-to-role` or a
 prompt-overlay delegation to request a bounded quality pass. Good triggers
 include non-trivial changed behavior, regression risk, failure paths, edge
@@ -43,7 +79,7 @@ unavailable or the host cannot delegate, continue verification yourself by
 checking the same targeted coverage, regression, acceptance, and residual-risk
 concerns.
 
-When `.agents/roles/implementation-engineer.md` exists and selecting checks
+When `.agents/roles/implementation-engineer/ROLE.md` exists and selecting checks
 depends on changed implementation boundaries, likely touched files, dependency
 order, fixtures, compatibility paths, build or package artifacts, or
 documentation impact, use `delegate-to-role` or a prompt-overlay delegation to
@@ -57,6 +93,14 @@ verification yourself by checking the same implementation-boundary and
 coverage-handoff concerns.
 
 ## Workflow
+
+Verification is the Task Completion gate evidence, not approval by itself.
+Check that the task was `🟨` before work, that implementation evidence exists,
+and that the proposed `✅` record includes actor, UTC completion timestamp,
+completion reason, commands/results, validation, and residual risks. A gap
+requires `⚠️` with a reason and next action. Escalate to Boss when acceptance
+would waive a safety/quality finding, accept material residual risk, change
+scope, publish externally, or close the plan.
 
 1. Identify the changed subsystem and read its design and quality guidance.
 2. Run targeted tests or deterministic checks first.

@@ -1,6 +1,9 @@
 ---
 name: project-init
-description: Initialize or repair a project's `_docs` documentation structure without overwriting existing project-owned content. Use when a user asks to initialize project docs, bootstrap documentation, or create the standard knowledge-base and planning folders.
+description: Initialize or repair a project's `_docs` documentation structure without overwriting existing project-owned content. Use as a lifecycle procedure selected by project-manager or a delegated role, or for bootstrapping before project-manager is active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Project Init
@@ -12,6 +15,33 @@ This skill manages documentation scaffolding only. It does not install package
 dependencies, create product implementation files, initialize Git remotes, or
 begin feature implementation unless the user explicitly asks for those actions
 separately.
+
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
 
 ## Workflow
 

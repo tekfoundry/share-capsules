@@ -9,9 +9,26 @@
   "docs": [
     "README.md",
     "plan-example.md",
-    "workflow.md",
-    "engineering-best-practices.md"
+    "workflow.md"
   ],
+  "guidanceDir": "guidance",
   "templatesDir": "templates",
-  "skillsDir": "skills"
+  "skillsDir": "skills",
+  "dependencies": {
+    "roles": [
+      {
+        "source": "aix",
+        "path": "roles/project-manager",
+        "activeName": "project-manager"
+      }
+    ]
+  },
+  "team": {
+    "path": "team.md",
+    "version": "2"
+  },
+  "requiredCapabilities": [
+    "native-worker-creation",
+    "correlated-results"
+  ]
 }

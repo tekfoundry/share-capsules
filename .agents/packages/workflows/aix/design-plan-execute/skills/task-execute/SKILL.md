@@ -1,6 +1,9 @@
 ---
 name: task-execute
-description: Execute one concrete task from an authorized implementation plan or approved micro-fix. Use when Codex is asked to implement, complete, or continue a task within a plan phase, including selecting the only in-progress plan when no plan is named; honor a user-specified task when provided, otherwise select the best next open task from the current phase. Includes updating task status, making the smallest coherent change, running targeted verification, and reporting evidence; stop when task scope, phase, authorization, or safety-sensitive behavior is unclear.
+description: Execute one concrete task from an authorized implementation plan or approved micro-fix. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Task Execute
@@ -13,14 +16,47 @@ instructions, and current code are authoritative.
 Do not use this skill to activate backlog work, complete an entire phase by
 default, or broaden the task into adjacent refactors.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Role Collaboration
+
+For PM-routed work, inspect the complete host/tool registry, including
+deferred tools, before dispatch. Native delegation is required. An unknown or
+unavailable required capability blocks parent-session and prompt-overlay
+fallback. The prompt-overlay options below apply only to direct non-PM use,
+bootstrap before PM activation, or explicit developer override.
 
 `task-execute` owns the selected task, implementation slice, targeted
 verification, plan status update, and task closeout evidence. Roles can supply
 bounded specialist judgment, but they do not own task selection, file edits,
 command execution, lifecycle state, or final completion decisions.
 
-When `.agents/roles/quality-engineer.md` exists and the task's success depends
+When `.agents/roles/quality-engineer/ROLE.md` exists and the task's success depends
 on choosing or judging targeted checks, use `delegate-to-role` or a
 prompt-overlay delegation to request bounded quality input. Good triggers
 include non-trivial changed behavior, failure paths, regression risk, manual
@@ -32,7 +68,7 @@ appropriate. Do not require `quality-engineer` for direct use. If the role is
 unavailable or the host cannot delegate, continue the task yourself by checking
 the same verification and regression concerns.
 
-When `.agents/roles/implementation-engineer.md` exists and the task's
+When `.agents/roles/implementation-engineer/ROLE.md` exists and the task's
 implementation boundary is non-trivial, use `delegate-to-role` or a
 prompt-overlay delegation to request bounded implementation input before
 editing. Good triggers include unclear task scope, likely changed files, test
@@ -115,6 +151,11 @@ work.
 
 ## 4. Implement
 
+At Task Start, write `🟨` before implementation begins and retain `owner`,
+`assigned`, and `started-at`. Do not use direct completion or blocked-marker
+shortcuts. If work cannot proceed, use `⚠️` with an allowed reason and
+actionable next step.
+
 For an authorized and ready task:
 
 1. Mark the task in progress using the plan's existing status convention when
@@ -144,6 +185,14 @@ checks, builds, linting, smoke checks, or packaging/release validation for the
 affected subsystem.
 
 ## 6. Close the Task
+
+For `✅`, record `completed-at`, completion reason, changed files/artifacts,
+commands and results, validation/sign-off where required, documentation impact,
+and residual risks. The assigned owner reports evidence; `quality-engineer`
+validates when required; `project-manager` reconciles authoritative state.
+Use `⚠️` for blocked, deferred, skipped, superseded, awaiting Boss approval,
+or dependency/verification follow-up. A completed task is terminal for its
+scope; reopening requires a recorded decision and fresh evidence.
 
 After verification:
 

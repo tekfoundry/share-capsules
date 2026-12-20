@@ -1,12 +1,42 @@
 ---
 name: plan-complete
-description: Close an implementation plan only after tasks, verification, design promotion, risks, and documentation impact are resolved or explicitly recorded. Use when a user asks to complete or archive a plan.
+description: Close an implementation plan only after tasks, verification, design promotion, risks, and documentation impact are resolved or explicitly recorded. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Plan Complete
 
 Use this skill for plan closeout. Do not archive a plan merely because files
 changed or most tasks are marked complete.
+
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
 
 ## Role Collaboration
 
@@ -15,7 +45,7 @@ promotion, documentation review, and archive placement. Roles can supply
 bounded specialist judgment, but they do not own completion approval,
 developer acceptance, lifecycle state, or final residual-risk decisions.
 
-When `.agents/roles/security-engineer.md` exists and the plan includes
+When `.agents/roles/security-engineer/ROLE.md` exists and the plan includes
 security-sensitive behavior, use `delegate-to-role` or a prompt-overlay
 delegation to request the required post-phase security review before
 completion. Good triggers include trust boundaries, secrets, authentication,
@@ -30,7 +60,7 @@ Do not require `security-engineer` for direct use. If the role is unavailable
 or the host cannot delegate, continue closeout yourself by checking the same
 security-sensitive behavior and recording the review evidence.
 
-When `.agents/roles/ux-writer.md` exists and the completed work changed
+When `.agents/roles/ux-writer/ROLE.md` exists and the completed work changed
 user-facing or developer-facing copy, use `delegate-to-role` or a
 prompt-overlay delegation to request bounded final copy-readiness input before
 archive. Good triggers include labels, prompts, command help, terminal output,
@@ -46,7 +76,7 @@ Do not use the role to override developer acceptance or approve final wording
 for product claims, security language, legal text, support promises, or release
 commitments.
 
-When `.agents/roles/quality-engineer.md` exists and closeout depends on
+When `.agents/roles/quality-engineer/ROLE.md` exists and closeout depends on
 verification evidence, validation gaps, regression risk, manual validation, or
 residual-risk judgment, use `delegate-to-role` or a prompt-overlay delegation
 to request bounded final quality input before archive.
@@ -60,7 +90,7 @@ coverage, regression, manual-validation, skipped-check, evidence, and
 residual-risk concerns. Do not use the role to override developer acceptance,
 waive checks, or replace `work-verify`.
 
-When `.agents/roles/documentation-specialist.md` exists and closeout depends
+When `.agents/roles/documentation-specialist/ROLE.md` exists and closeout depends
 on documentation impact, design promotion, current-state accuracy,
 documentation structure, README or workflow-doc updates, link/index coverage,
 or documentation follow-up, use `delegate-to-role` or a prompt-overlay

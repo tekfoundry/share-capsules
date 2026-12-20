@@ -1,6 +1,9 @@
 ---
 name: plan-create
-description: Start and refine a backlog implementation plan from user intent, repository context, and explicit success criteria. Use when a user asks to plan-create, create, draft, or turn an idea into a plan; always place new plans under `_docs/plans/backlog/` for developer review before activation.
+description: Start and refine a backlog implementation plan from user intent, repository context, and explicit success criteria. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Plan Create
@@ -9,6 +12,33 @@ Use this skill to turn an initial request into a decision-complete backlog
 plan through a collaborative technical-design process. This is a planning
 workflow; do not implement the proposed work unless the user explicitly
 activates the backlog plan afterward.
+
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
 
 Act as a technical design partner. Lead the user from a high-level product
 goal into implementation-ready design intent and phased work, but keep the
@@ -21,14 +51,14 @@ can supply bounded specialist judgment, but they do not own template
 resolution, file placement, lifecycle state, accepted gates, final task
 breakdown, or user-facing handoff.
 
-When `.agents/roles/product-strategist.md` exists and the plan needs stronger
+When `.agents/roles/product-owner/ROLE.md` exists and the plan needs stronger
 vision, audience, value, scope, tradeoff, sequencing, or product-fit judgment,
 use `delegate-to-role` or a prompt-overlay delegation to request a bounded
-product-strategy pass. Fold the returned evidence into `Context`,
+product-owner pass. Fold the returned evidence into `Context`,
 `High-Level Goal`, open questions, risks, and later scope boundaries as
 appropriate.
 
-When `.agents/roles/product-designer.md` exists and the plan involves user
+When `.agents/roles/product-designer/ROLE.md` exists and the plan involves user
 flows, interaction design, accessibility, layout hierarchy, prototypes,
 terminal UX, prompts, or design-system fit, use `delegate-to-role` or a
 prompt-overlay delegation to request a bounded product-design pass. Fold the
@@ -37,7 +67,7 @@ returned evidence into `Design Intent`, `Non-Goals`,
 constraints, open questions, and human review notes as appropriate. Do not use
 the role to finalize product surfaces without developer review.
 
-When `.agents/roles/requirements-engineer.md` exists and the high-level goal
+When `.agents/roles/requirements-engineer/ROLE.md` exists and the high-level goal
 has been accepted, use `delegate-to-role` or a prompt-overlay delegation to
 request a bounded requirements pass for Design Intent. Good triggers include
 requirements, actors, workflows, inputs, outputs, constraints, non-goals,
@@ -49,7 +79,7 @@ questions, and human review notes as appropriate. Do not use the role to
 invent requirements from thin context or to approve implementation phases
 before Design Intent is accepted.
 
-When `.agents/roles/technical-architect.md` exists and the plan involves
+When `.agents/roles/technical-architect/ROLE.md` exists and the plan involves
 system boundaries, component contracts, module ownership, runtime contracts,
 integration choices, data flow, persistence, package-management behavior,
 workflow lifecycle behavior, or maintainability tradeoffs, use
@@ -60,7 +90,7 @@ verification expectations, risks, and promotion-to-design notes as
 appropriate. Use architecture review to shape phases only after Design Intent
 is accepted.
 
-When `.agents/roles/security-engineer.md` exists and the plan involves trust
+When `.agents/roles/security-engineer/ROLE.md` exists and the plan involves trust
 boundaries, secrets, authentication, authorization, permissions, dependency or
 supply-chain risk, local file writes, overwrites, deletes, renames, external
 systems, network access, package trust, workflow installation or updates,
@@ -72,7 +102,7 @@ expectations, implementation-phase constraints, open questions, and human
 review notes as appropriate. Do not use the role to approve unsafe behavior or
 waive security findings.
 
-When `.agents/roles/ux-writer.md` exists and the plan changes user-facing or
+When `.agents/roles/ux-writer/ROLE.md` exists and the plan changes user-facing or
 developer-facing text, use `delegate-to-role` or a prompt-overlay delegation
 to request a bounded UX writing pass. Good triggers include labels, prompts,
 command help, terminal output, errors, empty states, onboarding copy, README
@@ -83,7 +113,7 @@ constraints, open questions, and human review notes as appropriate. Do not use
 the role to finalize product claims, support promises, security language,
 legal text, release commitments, or other wording that needs developer review.
 
-When `.agents/roles/quality-engineer.md` exists and Design Intent has been
+When `.agents/roles/quality-engineer/ROLE.md` exists and Design Intent has been
 accepted, use `delegate-to-role` or a prompt-overlay delegation to request a
 bounded quality pass for acceptance checks, verification strategy, regression
 risk, evidence expectations, skipped-check rationale, manual validation needs,
@@ -93,7 +123,7 @@ notes, open questions, and human review notes as appropriate. Do not use the
 role to run commands, mark phases ready, waive checks, or take over
 `work-verify`.
 
-When `.agents/roles/documentation-specialist.md` exists and the plan changes
+When `.agents/roles/documentation-specialist/ROLE.md` exists and the plan changes
 durable behavior, project-owned docs, README or workflow docs, developer-facing
 instructions, examples, or documentation closeout expectations, use
 `delegate-to-role` or a prompt-overlay delegation to request a bounded
@@ -106,7 +136,7 @@ open questions, risks, and human review notes as appropriate. Do not use the
 role to invent design truth, promote speculative behavior, finalize docs, or
 take over `review-and-refresh-docs`, `design-create`, or `design-promote`.
 
-When `.agents/roles/implementation-engineer.md` exists and Design Intent has
+When `.agents/roles/implementation-engineer/ROLE.md` exists and Design Intent has
 been accepted, use `delegate-to-role` or a prompt-overlay delegation to request
 bounded implementation-readiness input before phases and tasks are finalized.
 Good triggers include scoped task boundaries, phase sequencing, likely changed
@@ -119,7 +149,7 @@ use the role to authorize execution, edit files, mark tasks ready without
 developer acceptance, or bypass `plan-review`, `plan-activate`,
 `plan-execute`, `phase-execute`, `task-execute`, or `work-verify`.
 
-Do not require `product-strategist` for direct use. If the role is unavailable
+Do not require `product-owner` for direct use. If the role is unavailable
 or the host cannot delegate, continue the planning session yourself by asking
 concise product-vision questions and recording the answers in the living plan.
 Do not require `product-designer` for direct use either. If the role is
@@ -186,17 +216,19 @@ Intent is accepted.
 6. Run the vision gate first. Relentlessly clarify the high-level goal until
    both the agent and user agree on the product intent. Focus this stage on
    the "what" and "why"; avoid prematurely committing to the "how" unless it
-   constrains the goal. Use `product-strategist` for a bounded vision pass when
+   constrains the goal. Use `product-owner` for a bounded vision pass when
    that role is installed and product strategy would materially improve the
    plan.
 7. Record acceptance on the `High-Level Goal` heading only after the user
    agrees that the vision, audience, value, and scope direction are clear
    enough to continue.
-8. After the high-level goal is accepted, run the design-intent gate. Translate
-   the accepted goal into design intentions that describe the intended
-   implementation shape, tradeoffs, boundaries, interfaces, data and safety
-   posture, verification needs, rollout considerations, non-goals, and open
-   decisions. Use `requirements-engineer` for a bounded requirements pass
+8. After the high-level goal is accepted, run the design-intent gate. The
+   `product-owner` is accountable for the Design Intent section and gate result;
+   `technical-architect` is a collaborator who advises on architecture and
+   maintainability without replacing product ownership. Translate the accepted
+   goal into design intentions that describe the intended implementation shape,
+   tradeoffs, boundaries, interfaces, data and safety posture, verification
+   needs, rollout considerations, non-goals, and open decisions. Use `requirements-engineer` for a bounded requirements pass
    when requirements, actors, workflows, inputs, outputs, constraints,
    non-goals, boundaries, acceptance signals, open decisions, or
    plan-readiness judgment need specialist review. Use `product-designer` for
@@ -261,6 +293,13 @@ Intent is accepted.
    request from the user.
 
 ## Planning Gates
+
+Use the nine-gate contract in `.agents/workflow.md` as the authority. Planning
+must pass Routing, Vision, Design Intent, and Plan in order. Vision, Design
+Intent, and Plan require a durable Boss approval record with explicit approval
+language naming the gate and scope; descriptive readiness is not approval. Do
+not draft authoritative phases/tasks before Design Intent is accepted, and do
+not imply Activation approval from plan acceptance.
 
 Require explicit user agreement before moving past these gates:
 

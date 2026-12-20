@@ -1,6 +1,9 @@
 ---
 name: code-review-refactor
-description: Review project code for maintainability risks, recommend focused refactors, and route substantial changes through developer-approved planning before implementation.
+description: Review project code for maintainability risks, recommend focused refactors, and route substantial changes through developer-approved planning before implementation. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Code Review Refactor
@@ -9,24 +12,51 @@ Use this skill when the developer asks for a codebase maintainability review,
 refactor recommendations, or help turning review findings into safe refactor
 work.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Pre-flight
 
 1. Read the repository entrypoint instructions, usually `AGENTS.md`.
-2. Confirm `.agents/engineering-best-practices.md` exists.
-3. If `.agents/engineering-best-practices.md` is missing, stop before reviewing
-   code. Tell the developer that the required engineering best-practices
-   document is missing and that it should define the project's code-quality,
-   ownership, testing, safety, refactor, and verification standards.
-4. Read `.agents/engineering-best-practices.md` fresh for this run and follow
-   it as the primary review standard.
-5. Read the project documentation router when it exists, usually
+2. Read focused review and maintainability guidance from the active role or
+   workflow guidance files that apply to the requested code area.
+3. If focused guidance is missing or incomplete for the requested review, use
+   the repository's current workflow rules and knowledge-base docs instead of
+   stopping solely because a legacy guidance file is absent. Report the
+   guidance gap in the review.
+4. Read the project documentation router when it exists, usually
    `_docs/README.md`, then read only the design docs needed for the requested
    code area.
-6. Check the current worktree status. Preserve user-authored files and
+5. Check the current worktree status. Preserve user-authored files and
    unrelated changes.
 
 Do not hard-code file-size thresholds, ownership rules, testing expectations,
-or refactor policy from memory. Use the current best-practices document.
+or refactor policy from memory. Use the current focused guidance, repository
+instructions, and project documentation.
 
 ## Default scope
 
@@ -58,20 +88,24 @@ such as `find` when it is not.
 
 Review for correctness and maintainability before style.
 
-When `.agents/roles/technical-architect.md` exists and the requested review
+When `.agents/roles/technical-architect/ROLE.md` exists and the requested review
 involves architectural coupling, module ownership, runtime contracts,
 integration boundaries, data flow, persistence, workflow lifecycle behavior,
 package-management behavior, or large cross-module refactors, use
-`delegate-to-role` or a prompt-overlay delegation to request a bounded
-architecture-risk pass.
+`delegate-to-role` or native delegation to request a bounded architecture-risk
+pass. For PM-routed work, native delegation is required: an unavailable or
+unknown `native-worker-creation` or `correlated-results` capability blocks
+parent fallback. Prompt-overlay is allowed only for bootstrap before PM
+activation, direct non-PM use, or an explicit developer override.
 
 Fold returned evidence into the normal review findings, refactor
 recommendations, suggested process mode, verification impact, documentation
 impact, or plan-mode scope as appropriate. Do not require
-`technical-architect` for direct use. If the role is unavailable or the host
-cannot delegate, continue the review yourself by checking the same architecture
-and ownership concerns. The role must not choose findings, approve refactors,
-edit files, or bypass the developer confirmation gate.
+`technical-architect` for direct non-PM use. If the role is unavailable or the
+host cannot delegate in direct non-PM use, continue the review yourself by
+checking the same architecture and ownership concerns. The role must not
+choose findings, approve refactors, edit files, or bypass the developer
+confirmation gate.
 
 Check for:
 

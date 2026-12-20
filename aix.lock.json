@@ -7,7 +7,7 @@
       "sourceType": "git",
       "sourceUrl": "https://github.com/tekfoundry/ai-extensions.git",
       "requestedRef": "master",
-      "resolvedCommit": "495f42dc0762d930eb09b6a27fe6b1f114bdd7b5",
+      "resolvedCommit": "6fef645d281c6d5902ff39d9ccf97744fd633f94",
       "sourcePath": "discover-skill",
       "packagePath": ".agents/packages/skills/aix/discover-skill",
       "activationPath": ".agents/skills/discover-skill",
@@ -25,7 +25,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "942377aed594797204dc3a0a679419650f2af3bc5effc1023141e64ca4a11104"
+          "sha256": "ce5beeb00889fbe16e984f5fdad5c7ad7e34bfdbfe6487d53a2a2dbe49688687"
         }
       ],
       "activeFiles": [
@@ -39,7 +39,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "942377aed594797204dc3a0a679419650f2af3bc5effc1023141e64ca4a11104"
+          "sha256": "ce5beeb00889fbe16e984f5fdad5c7ad7e34bfdbfe6487d53a2a2dbe49688687"
         }
       ]
     },
@@ -60,21 +60,21 @@
       "packageFiles": [
         {
           "path": "README.md",
-          "sha256": "114d87b4ab74be0fc83f25da5e69fb5af4dcc5791e11bfbaa34ac840fb804ed3"
+          "sha256": "d1c8ee03c677d02e268245139b215c8e14878e7956f37ccbbf1620a278ba71d5"
         },
         {
           "path": "SKILL.md",
-          "sha256": "a9733a149f7aa9c957201c30007cc05c3fd5fce85779f35271005379826abe62"
+          "sha256": "77c45da187411e132f570ee15619e9e3f11d096ede70058acfb106a7ed4c58e9"
         }
       ],
       "activeFiles": [
         {
           "path": "README.md",
-          "sha256": "114d87b4ab74be0fc83f25da5e69fb5af4dcc5791e11bfbaa34ac840fb804ed3"
+          "sha256": "d1c8ee03c677d02e268245139b215c8e14878e7956f37ccbbf1620a278ba71d5"
         },
         {
           "path": "SKILL.md",
-          "sha256": "a9733a149f7aa9c957201c30007cc05c3fd5fce85779f35271005379826abe62"
+          "sha256": "77c45da187411e132f570ee15619e9e3f11d096ede70058acfb106a7ed4c58e9"
         }
       ]
     },
@@ -95,21 +95,21 @@
       "packageFiles": [
         {
           "path": "README.md",
-          "sha256": "ef73235cac70cea4777650710943b864a7ed6ffb5424a812aa251bb1fce6ee0c"
+          "sha256": "31cda4d4acd0a474d7dc78e3b169027ff468e8576425d032f9d2a6a560cde1df"
         },
         {
           "path": "SKILL.md",
-          "sha256": "6e2bd2a386d2e4075aed2267310750b7fa2aff29b068de18a0837e08fd36af0c"
+          "sha256": "0bfd62fb845e2ece358a27d37dd976374ad3d63d68ec4f4da62d66a068950c4a"
         }
       ],
       "activeFiles": [
         {
           "path": "README.md",
-          "sha256": "ef73235cac70cea4777650710943b864a7ed6ffb5424a812aa251bb1fce6ee0c"
+          "sha256": "31cda4d4acd0a474d7dc78e3b169027ff468e8576425d032f9d2a6a560cde1df"
         },
         {
           "path": "SKILL.md",
-          "sha256": "6e2bd2a386d2e4075aed2267310750b7fa2aff29b068de18a0837e08fd36af0c"
+          "sha256": "0bfd62fb845e2ece358a27d37dd976374ad3d63d68ec4f4da62d66a068950c4a"
         }
       ]
     },
@@ -130,21 +130,21 @@
       "packageFiles": [
         {
           "path": "README.md",
-          "sha256": "f79ec334bc2475d54e847c41189af23e2bf5d51279fdb088b8b4e7c9fe85b3ba"
+          "sha256": "1a7c75c90775a24536b425538e5e41241096b5af9d1e741846746d7c8b9dbb0b"
         },
         {
           "path": "SKILL.md",
-          "sha256": "e91386508e7e09368ed97cd6cff51918f0d9d19a32e49e1dc15fdfc2ce68dc2a"
+          "sha256": "ae60c0467f0049cfd59a77914cbc1c3978e960d6a47509d30fe2b8d36fdaa058"
         }
       ],
       "activeFiles": [
         {
           "path": "README.md",
-          "sha256": "f79ec334bc2475d54e847c41189af23e2bf5d51279fdb088b8b4e7c9fe85b3ba"
+          "sha256": "1a7c75c90775a24536b425538e5e41241096b5af9d1e741846746d7c8b9dbb0b"
         },
         {
           "path": "SKILL.md",
-          "sha256": "e91386508e7e09368ed97cd6cff51918f0d9d19a32e49e1dc15fdfc2ce68dc2a"
+          "sha256": "ae60c0467f0049cfd59a77914cbc1c3978e960d6a47509d30fe2b8d36fdaa058"
         }
       ]
     },
@@ -169,11 +169,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "b24dfd79a13cb291d72e122b24aac6d856d80fa1445104b8e22c39f0775a026e"
+          "sha256": "30bd98d79e6a468c5db437cbf52006eda8a4d28a2cb73c45b64ea6aec6f84d09"
         },
         {
           "path": "SKILL.md",
-          "sha256": "eaf3a784076d6f5baefb2d696cf96c10004aef39e53a43ec540ab8cbb91d590c"
+          "sha256": "0909bbab327b0ac6521ebfaf00645f8afe65515a0709553261ed15d77c9c7c5c"
         }
       ],
       "activeFiles": [
@@ -183,11 +183,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "b24dfd79a13cb291d72e122b24aac6d856d80fa1445104b8e22c39f0775a026e"
+          "sha256": "30bd98d79e6a468c5db437cbf52006eda8a4d28a2cb73c45b64ea6aec6f84d09"
         },
         {
           "path": "SKILL.md",
-          "sha256": "eaf3a784076d6f5baefb2d696cf96c10004aef39e53a43ec540ab8cbb91d590c"
+          "sha256": "0909bbab327b0ac6521ebfaf00645f8afe65515a0709553261ed15d77c9c7c5c"
         }
       ]
     },
@@ -212,11 +212,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "fc21034bf8f4a4af57f31ec2cd0eab8c7918ca805582d185fda32226c213114a"
+          "sha256": "c73551f0c0aa05f0b374c4fd7719509b0395b2bf1d031d244efa7266f783076c"
         },
         {
           "path": "SKILL.md",
-          "sha256": "5bc2b984a0281d01b28031496ed56e96d220bf22ee7dfbfb7a6673aacf998e3a"
+          "sha256": "75658b816d65b1dc3f7fc83e2ef947c684383311c033d938ba681ed01c744cd5"
         }
       ],
       "activeFiles": [
@@ -226,11 +226,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "fc21034bf8f4a4af57f31ec2cd0eab8c7918ca805582d185fda32226c213114a"
+          "sha256": "c73551f0c0aa05f0b374c4fd7719509b0395b2bf1d031d244efa7266f783076c"
         },
         {
           "path": "SKILL.md",
-          "sha256": "5bc2b984a0281d01b28031496ed56e96d220bf22ee7dfbfb7a6673aacf998e3a"
+          "sha256": "75658b816d65b1dc3f7fc83e2ef947c684383311c033d938ba681ed01c744cd5"
         }
       ]
     },
@@ -255,11 +255,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "0e0a2fd969215d6d7dafc534f72a9e2bc025abd4f42a21f96d06a018c5a5835c"
+          "sha256": "0729f9e6fb85f556c520ae1d988b3ef42192f8e2d355aba498cd971731994b09"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c58f90652e025c5c1a1bb1d096a2ade107d81b3b9c8bfe0d51ce4bcd76953f1d"
+          "sha256": "100dab67649b38435b947b86e128bf4033ad5a2d413ca491be2ddfaafefa63fa"
         }
       ],
       "activeFiles": [
@@ -269,11 +269,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "0e0a2fd969215d6d7dafc534f72a9e2bc025abd4f42a21f96d06a018c5a5835c"
+          "sha256": "0729f9e6fb85f556c520ae1d988b3ef42192f8e2d355aba498cd971731994b09"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c58f90652e025c5c1a1bb1d096a2ade107d81b3b9c8bfe0d51ce4bcd76953f1d"
+          "sha256": "100dab67649b38435b947b86e128bf4033ad5a2d413ca491be2ddfaafefa63fa"
         }
       ]
     },
@@ -298,11 +298,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "def972db276230928e59cd014c5cfbaeda6523562825b10354967235e3df04e4"
+          "sha256": "01b0abca268e7b1bcee777f6472581e787ab04e880ea3e85f127bc9afc803fdd"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d9ee502d087f0f73c14eabefa5f06d64f2a7bc9d4c1ead6cb4ed98c82a92ea51"
+          "sha256": "524956f5c90c1274cd35b1dfadb589657f20f86a5171f4b6b54f4586f01fa4f5"
         }
       ],
       "activeFiles": [
@@ -312,11 +312,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "def972db276230928e59cd014c5cfbaeda6523562825b10354967235e3df04e4"
+          "sha256": "01b0abca268e7b1bcee777f6472581e787ab04e880ea3e85f127bc9afc803fdd"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d9ee502d087f0f73c14eabefa5f06d64f2a7bc9d4c1ead6cb4ed98c82a92ea51"
+          "sha256": "524956f5c90c1274cd35b1dfadb589657f20f86a5171f4b6b54f4586f01fa4f5"
         }
       ]
     },
@@ -341,11 +341,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "eb36a6cbc9c4e3c3d3dc6522ef4650b1e5619d614bc63dc77c7c48f75412a62d"
+          "sha256": "55a64d5f296bbdbeb3c48d7c942c48dea235579141676808829b66510fc6745d"
         },
         {
           "path": "SKILL.md",
-          "sha256": "11ff149c386910b866146b0d0152af047417466cfb498bc42a26b3e0707bed4d"
+          "sha256": "87765f299ad2ba1a4543e6eabf0c721edabbf63306750c13c5e2bc86c0846756"
         }
       ],
       "activeFiles": [
@@ -355,11 +355,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "eb36a6cbc9c4e3c3d3dc6522ef4650b1e5619d614bc63dc77c7c48f75412a62d"
+          "sha256": "55a64d5f296bbdbeb3c48d7c942c48dea235579141676808829b66510fc6745d"
         },
         {
           "path": "SKILL.md",
-          "sha256": "11ff149c386910b866146b0d0152af047417466cfb498bc42a26b3e0707bed4d"
+          "sha256": "87765f299ad2ba1a4543e6eabf0c721edabbf63306750c13c5e2bc86c0846756"
         }
       ]
     },
@@ -384,11 +384,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "a8d1a0dca10bacf6e0734ae04c8a00fa5265c3872fe5f123ac27efc8d1e56ebe"
+          "sha256": "bd6f06075e5faf295435a5b823a5969a7fc99a6515c5e55f0f3a2727a585ea0c"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d9ccb16b882be508b9618c2bf3d85397e9d14c26c9e96d452cea7480363544d1"
+          "sha256": "484df062adc09da8bceb50f57f048abeafce103503c5b7bb69ba2f81f3cba41f"
         }
       ],
       "activeFiles": [
@@ -398,11 +398,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "a8d1a0dca10bacf6e0734ae04c8a00fa5265c3872fe5f123ac27efc8d1e56ebe"
+          "sha256": "bd6f06075e5faf295435a5b823a5969a7fc99a6515c5e55f0f3a2727a585ea0c"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d9ccb16b882be508b9618c2bf3d85397e9d14c26c9e96d452cea7480363544d1"
+          "sha256": "484df062adc09da8bceb50f57f048abeafce103503c5b7bb69ba2f81f3cba41f"
         }
       ]
     },
@@ -427,11 +427,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "2a27127571634c51a4eff72830fc331d338ff19e207089ef31553366c0281133"
+          "sha256": "5d0bbd69e57c83a85262c97502bd10cef1f20008e5b0ec8ee842e195bf02965d"
         },
         {
           "path": "SKILL.md",
-          "sha256": "cd6e409f744c1ba34e368c581ec2652ae4f2760a1d649d8cce05f6e3fe75d552"
+          "sha256": "e11aa7f6368ea3244a1a9f6f94e1ee64381c3d9ecab22a1062aa4b11877d8cf5"
         }
       ],
       "activeFiles": [
@@ -441,11 +441,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "2a27127571634c51a4eff72830fc331d338ff19e207089ef31553366c0281133"
+          "sha256": "5d0bbd69e57c83a85262c97502bd10cef1f20008e5b0ec8ee842e195bf02965d"
         },
         {
           "path": "SKILL.md",
-          "sha256": "cd6e409f744c1ba34e368c581ec2652ae4f2760a1d649d8cce05f6e3fe75d552"
+          "sha256": "e11aa7f6368ea3244a1a9f6f94e1ee64381c3d9ecab22a1062aa4b11877d8cf5"
         }
       ]
     },
@@ -470,11 +470,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "c1ccfd1cfb93f6948c7f6d64a10b98205f630a180840151b98ed00cff6a63b43"
+          "sha256": "3c3008e1b19c7174b805fc6a4ccb12cbf7855b9f1573967c4eaeb5e9056df633"
         },
         {
           "path": "SKILL.md",
-          "sha256": "afb32b440d99dad4a2f03ff04d6995f33506362406a46de70e588fa4609a96a3"
+          "sha256": "85f8479977a4a506a5a067e27a72870260bc05863f00afb52931e34d4348b447"
         }
       ],
       "activeFiles": [
@@ -484,11 +484,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "c1ccfd1cfb93f6948c7f6d64a10b98205f630a180840151b98ed00cff6a63b43"
+          "sha256": "3c3008e1b19c7174b805fc6a4ccb12cbf7855b9f1573967c4eaeb5e9056df633"
         },
         {
           "path": "SKILL.md",
-          "sha256": "afb32b440d99dad4a2f03ff04d6995f33506362406a46de70e588fa4609a96a3"
+          "sha256": "85f8479977a4a506a5a067e27a72870260bc05863f00afb52931e34d4348b447"
         }
       ]
     },
@@ -513,11 +513,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "f2e40aece0fb292874754c0d98664f5545c4599c8ec08f3b446320b054e36fb6"
+          "sha256": "1900eb10c9b117349290f251ad58bb7d4d20c9fb9993ff6ca26ef83f0367a51a"
         },
         {
           "path": "SKILL.md",
-          "sha256": "3f578cc8d958ac75a4d6f6435873a142ec55d5989802f4d7ed795784ca426b75"
+          "sha256": "d18acefd56b87751ae1772c46db1f999de4f5ab2ac212331b8a8bf351c34accb"
         }
       ],
       "activeFiles": [
@@ -527,11 +527,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "f2e40aece0fb292874754c0d98664f5545c4599c8ec08f3b446320b054e36fb6"
+          "sha256": "1900eb10c9b117349290f251ad58bb7d4d20c9fb9993ff6ca26ef83f0367a51a"
         },
         {
           "path": "SKILL.md",
-          "sha256": "3f578cc8d958ac75a4d6f6435873a142ec55d5989802f4d7ed795784ca426b75"
+          "sha256": "d18acefd56b87751ae1772c46db1f999de4f5ab2ac212331b8a8bf351c34accb"
         }
       ]
     },
@@ -556,11 +556,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "a5daf0ce13909ffe1a3598ce962dafae7e52baf2fb1fa6cde828206c66e4185e"
+          "sha256": "7e39215972c9231c5816fb1c6a36535770b56dd29c5553cc68fae8a26b0fcdf4"
         },
         {
           "path": "SKILL.md",
-          "sha256": "f4e601bbc10ab9f63e1a88af7c31b84842d4e546cbdf49e2cbd03e43a39f17d4"
+          "sha256": "6a855e42b43fa42a17ff2e9348e6dcbcbdcfa4553444c7574e509eca20fc8e89"
         }
       ],
       "activeFiles": [
@@ -570,11 +570,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "a5daf0ce13909ffe1a3598ce962dafae7e52baf2fb1fa6cde828206c66e4185e"
+          "sha256": "7e39215972c9231c5816fb1c6a36535770b56dd29c5553cc68fae8a26b0fcdf4"
         },
         {
           "path": "SKILL.md",
-          "sha256": "f4e601bbc10ab9f63e1a88af7c31b84842d4e546cbdf49e2cbd03e43a39f17d4"
+          "sha256": "6a855e42b43fa42a17ff2e9348e6dcbcbdcfa4553444c7574e509eca20fc8e89"
         }
       ]
     },
@@ -599,11 +599,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "527d48c14292b88478f2a3c69e1b316e34275287c3f6fe3039d06d971ccd09c8"
+          "sha256": "d158c116b710742c00e6dc071664e0befa5ce6baf1dbf9e1c2f3d3c17ba7fc35"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c365ce5162dc9ae05eb9cdea5590dc1b9870f8e1894c199e0ad0aab30ad4cd15"
+          "sha256": "0fb65ae8af6b3e831c0f32862796aff5bce1427745976cc091ff80ac9424f9b8"
         }
       ],
       "activeFiles": [
@@ -613,11 +613,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "527d48c14292b88478f2a3c69e1b316e34275287c3f6fe3039d06d971ccd09c8"
+          "sha256": "d158c116b710742c00e6dc071664e0befa5ce6baf1dbf9e1c2f3d3c17ba7fc35"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c365ce5162dc9ae05eb9cdea5590dc1b9870f8e1894c199e0ad0aab30ad4cd15"
+          "sha256": "0fb65ae8af6b3e831c0f32862796aff5bce1427745976cc091ff80ac9424f9b8"
         }
       ]
     },
@@ -642,11 +642,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "662cc9425337953998ab4602dec4a34964e738c5fbf0b84759238987ff874b6e"
+          "sha256": "31c725d46fef236fb9307309ea3a0fa61154b80f13841820d36437c5d4b6c884"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d328e9d3ef6733d6ab3eb4d43e1cef564aef37beaa8f7e3ac94e887ee46a711e"
+          "sha256": "454e447ad7424539f8acf059c6b5b3e1d6344347456e4cb1f07fd7b4e68a6375"
         }
       ],
       "activeFiles": [
@@ -656,11 +656,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "662cc9425337953998ab4602dec4a34964e738c5fbf0b84759238987ff874b6e"
+          "sha256": "31c725d46fef236fb9307309ea3a0fa61154b80f13841820d36437c5d4b6c884"
         },
         {
           "path": "SKILL.md",
-          "sha256": "d328e9d3ef6733d6ab3eb4d43e1cef564aef37beaa8f7e3ac94e887ee46a711e"
+          "sha256": "454e447ad7424539f8acf059c6b5b3e1d6344347456e4cb1f07fd7b4e68a6375"
         }
       ]
     },
@@ -685,11 +685,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "e5faaa35186382df774d04018ee903a1f13081c72ea6f98b672de4e7202caf43"
+          "sha256": "fd5e8911573d374ca5af22a18684ea8e0871565d92da22cedb609e4c2a54eda0"
         },
         {
           "path": "SKILL.md",
-          "sha256": "ea3065099777d177e168e0563752f1a9a71d298909228554c3fe9aeb86e78cbe"
+          "sha256": "04a3e140067353b68e4507a2ec7cf08e865110dad1651176080e3d761e82785e"
         }
       ],
       "activeFiles": [
@@ -699,11 +699,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "e5faaa35186382df774d04018ee903a1f13081c72ea6f98b672de4e7202caf43"
+          "sha256": "fd5e8911573d374ca5af22a18684ea8e0871565d92da22cedb609e4c2a54eda0"
         },
         {
           "path": "SKILL.md",
-          "sha256": "ea3065099777d177e168e0563752f1a9a71d298909228554c3fe9aeb86e78cbe"
+          "sha256": "04a3e140067353b68e4507a2ec7cf08e865110dad1651176080e3d761e82785e"
         }
       ]
     },
@@ -728,11 +728,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "329296f92f767cf25162b092f4b0571ab711c371782d8726e1524991e08635a9"
+          "sha256": "00d9d7271e0ed0bf994c17922598c584a7adaa4d4e0c2d6bb32cfa3af163f287"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c252b159f4cb1d849d79e005815af3f04bb16edff61739a7334cd39c92146cb0"
+          "sha256": "f66a49f67cbff827625e09ec4cd22570807e224d2fdf7f45ae9be349736e018f"
         }
       ],
       "activeFiles": [
@@ -742,11 +742,11 @@
         },
         {
           "path": "README.md",
-          "sha256": "329296f92f767cf25162b092f4b0571ab711c371782d8726e1524991e08635a9"
+          "sha256": "00d9d7271e0ed0bf994c17922598c584a7adaa4d4e0c2d6bb32cfa3af163f287"
         },
         {
           "path": "SKILL.md",
-          "sha256": "c252b159f4cb1d849d79e005815af3f04bb16edff61739a7334cd39c92146cb0"
+          "sha256": "f66a49f67cbff827625e09ec4cd22570807e224d2fdf7f45ae9be349736e018f"
         }
       ]
     }
@@ -756,9 +756,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/documentation-specialist.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/documentation-specialist.md",
-      "activationPath": ".agents/roles/documentation-specialist.md",
+      "sourcePath": "roles/project-dev/documentation-specialist",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/documentation-specialist",
+      "activationPath": ".agents/roles/documentation-specialist",
       "originalName": "documentation-specialist",
       "activeName": "documentation-specialist",
       "requested": false,
@@ -768,14 +768,18 @@
       },
       "packageFiles": [
         {
-          "path": "documentation-specialist.md",
-          "sha256": "7d5dec9908903050362b58dc5dca37796e6bf4257d0123557a0cb2586139a471"
+          "path": "GUIDANCE.md",
+          "sha256": "79c75aed73868295869e4805e2ad33a0e9509b63c82e750c01261f2778ae2de6"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "afe534ebad1b80545a010e0ab3dc5501cd8555a7d47e5a2b054bbb92fb459868"
         }
       ],
       "activeFiles": [
         {
-          "path": "documentation-specialist.md",
-          "sha256": "7d5dec9908903050362b58dc5dca37796e6bf4257d0123557a0cb2586139a471"
+          "path": "ROLE.md",
+          "sha256": "afe534ebad1b80545a010e0ab3dc5501cd8555a7d47e5a2b054bbb92fb459868"
         }
       ]
     },
@@ -783,9 +787,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/implementation-engineer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/implementation-engineer.md",
-      "activationPath": ".agents/roles/implementation-engineer.md",
+      "sourcePath": "roles/project-dev/implementation-engineer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/implementation-engineer",
+      "activationPath": ".agents/roles/implementation-engineer",
       "originalName": "implementation-engineer",
       "activeName": "implementation-engineer",
       "requested": false,
@@ -795,14 +799,18 @@
       },
       "packageFiles": [
         {
-          "path": "implementation-engineer.md",
-          "sha256": "1bd2c0d775b94dba1ffdc0ea7d13abe0159035b851e41b10dad6b88031bbc2d2"
+          "path": "GUIDANCE.md",
+          "sha256": "1796eb771fa687cac994b66ae3844dfa7b82bec02266d3fa239b7cc0e5ea2196"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "93a74c7ebc6c0f35617ae523fe5d5647d8ac486f81f9e8948099260ae3794343"
         }
       ],
       "activeFiles": [
         {
-          "path": "implementation-engineer.md",
-          "sha256": "1bd2c0d775b94dba1ffdc0ea7d13abe0159035b851e41b10dad6b88031bbc2d2"
+          "path": "ROLE.md",
+          "sha256": "93a74c7ebc6c0f35617ae523fe5d5647d8ac486f81f9e8948099260ae3794343"
         }
       ]
     },
@@ -810,9 +818,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/product-designer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/product-designer.md",
-      "activationPath": ".agents/roles/product-designer.md",
+      "sourcePath": "roles/project-dev/product-designer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/product-designer",
+      "activationPath": ".agents/roles/product-designer",
       "originalName": "product-designer",
       "activeName": "product-designer",
       "requested": false,
@@ -822,14 +830,18 @@
       },
       "packageFiles": [
         {
-          "path": "product-designer.md",
-          "sha256": "ff8477b48882c998dabe4ffe4414e24a87d76cd43302032d6167a6ff840fb64e"
+          "path": "GUIDANCE.md",
+          "sha256": "1c55fb4331f52673ad00d871f35e0a672c969ce55e1c49504cf8de38ec5cf9e4"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "78f76e8d2064a7dca7213446108a3a0d8c7ac49382325c11aeaf37a41286401f"
         }
       ],
       "activeFiles": [
         {
-          "path": "product-designer.md",
-          "sha256": "ff8477b48882c998dabe4ffe4414e24a87d76cd43302032d6167a6ff840fb64e"
+          "path": "ROLE.md",
+          "sha256": "78f76e8d2064a7dca7213446108a3a0d8c7ac49382325c11aeaf37a41286401f"
         }
       ]
     },
@@ -837,11 +849,11 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/product-strategist.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/product-strategist.md",
-      "activationPath": ".agents/roles/product-strategist.md",
-      "originalName": "product-strategist",
-      "activeName": "product-strategist",
+      "sourcePath": "roles/project-dev/product-owner",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/product-owner",
+      "activationPath": ".agents/roles/product-owner",
+      "originalName": "product-owner",
+      "activeName": "product-owner",
       "requested": false,
       "owner": {
         "kind": "workflow",
@@ -849,14 +861,18 @@
       },
       "packageFiles": [
         {
-          "path": "product-strategist.md",
-          "sha256": "b511131188e61b569778d628e96ce3a66228a36d605c8c681a0f4ddd55612bc0"
+          "path": "GUIDANCE.md",
+          "sha256": "41f5b976c8d44188b58f256e6748b0beebfcc4e65868a1ff0e513b458c94a4c3"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "ce33762112517810915b00a14c33439cc26932521167cac98815ce1fce159045"
         }
       ],
       "activeFiles": [
         {
-          "path": "product-strategist.md",
-          "sha256": "b511131188e61b569778d628e96ce3a66228a36d605c8c681a0f4ddd55612bc0"
+          "path": "ROLE.md",
+          "sha256": "ce33762112517810915b00a14c33439cc26932521167cac98815ce1fce159045"
         }
       ]
     },
@@ -864,9 +880,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/quality-engineer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/quality-engineer.md",
-      "activationPath": ".agents/roles/quality-engineer.md",
+      "sourcePath": "roles/project-dev/quality-engineer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/quality-engineer",
+      "activationPath": ".agents/roles/quality-engineer",
       "originalName": "quality-engineer",
       "activeName": "quality-engineer",
       "requested": false,
@@ -876,14 +892,18 @@
       },
       "packageFiles": [
         {
-          "path": "quality-engineer.md",
-          "sha256": "1ff38ddc921e1c61bcf73fb345e4691581fde21e1c3a05e365f75c751508ee62"
+          "path": "GUIDANCE.md",
+          "sha256": "dc6d60f421eea8a62431d38c8a192da785ea954a90b11005aa9d3b4c8339d40c"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "d3ed9db34a65f471a306cb0e8282d31df7dec994ad3e64cbe2705ab6f8c76db7"
         }
       ],
       "activeFiles": [
         {
-          "path": "quality-engineer.md",
-          "sha256": "1ff38ddc921e1c61bcf73fb345e4691581fde21e1c3a05e365f75c751508ee62"
+          "path": "ROLE.md",
+          "sha256": "d3ed9db34a65f471a306cb0e8282d31df7dec994ad3e64cbe2705ab6f8c76db7"
         }
       ]
     },
@@ -891,9 +911,40 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/requirements-engineer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/requirements-engineer.md",
-      "activationPath": ".agents/roles/requirements-engineer.md",
+      "sourcePath": "roles/project-dev/release-engineer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/release-engineer",
+      "activationPath": ".agents/roles/release-engineer",
+      "originalName": "release-engineer",
+      "activeName": "release-engineer",
+      "requested": false,
+      "owner": {
+        "kind": "workflow",
+        "name": "design-plan-execute"
+      },
+      "packageFiles": [
+        {
+          "path": "GUIDANCE.md",
+          "sha256": "78a60f7e2e4362b3165fee0571d61f2549573131a60154ba235a4d3266737616"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "ad0e84bc4c8ff0c9d96586118acc033bc55bc5a71d2ee98e487eed4835a382bb"
+        }
+      ],
+      "activeFiles": [
+        {
+          "path": "ROLE.md",
+          "sha256": "ad0e84bc4c8ff0c9d96586118acc033bc55bc5a71d2ee98e487eed4835a382bb"
+        }
+      ]
+    },
+    {
+      "kind": "role",
+      "source": "aix",
+      "sourceType": "git",
+      "sourcePath": "roles/project-dev/requirements-engineer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/requirements-engineer",
+      "activationPath": ".agents/roles/requirements-engineer",
       "originalName": "requirements-engineer",
       "activeName": "requirements-engineer",
       "requested": false,
@@ -903,14 +954,18 @@
       },
       "packageFiles": [
         {
-          "path": "requirements-engineer.md",
-          "sha256": "661ef92fa4279fa3eb9732dd4ec3c00eb8e4aeae6125f1b2f12642a7aa521d93"
+          "path": "GUIDANCE.md",
+          "sha256": "7a722250eb5de95ffb6df4e723746b4fa2e8b48d35dbc3185619d236f4c75623"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "47d5304a88604e8ccebb2653174af84232bb50339633c8773fc584e94da219b3"
         }
       ],
       "activeFiles": [
         {
-          "path": "requirements-engineer.md",
-          "sha256": "661ef92fa4279fa3eb9732dd4ec3c00eb8e4aeae6125f1b2f12642a7aa521d93"
+          "path": "ROLE.md",
+          "sha256": "47d5304a88604e8ccebb2653174af84232bb50339633c8773fc584e94da219b3"
         }
       ]
     },
@@ -918,9 +973,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/security-engineer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/security-engineer.md",
-      "activationPath": ".agents/roles/security-engineer.md",
+      "sourcePath": "roles/project-dev/security-engineer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/security-engineer",
+      "activationPath": ".agents/roles/security-engineer",
       "originalName": "security-engineer",
       "activeName": "security-engineer",
       "requested": false,
@@ -930,14 +985,18 @@
       },
       "packageFiles": [
         {
-          "path": "security-engineer.md",
-          "sha256": "3ddc95b5dfebfabc268c376cc0a5c40e4651fa847855addb7bd1aa99bca25184"
+          "path": "GUIDANCE.md",
+          "sha256": "fe25e13ae0ab418b658daea04048d3c670213e1fa6d26c938c9e6e96f41e4acd"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "2c0305a07e6132cb6facf2ae59e2604adda42c86d78b99a2977b197594e81574"
         }
       ],
       "activeFiles": [
         {
-          "path": "security-engineer.md",
-          "sha256": "3ddc95b5dfebfabc268c376cc0a5c40e4651fa847855addb7bd1aa99bca25184"
+          "path": "ROLE.md",
+          "sha256": "2c0305a07e6132cb6facf2ae59e2604adda42c86d78b99a2977b197594e81574"
         }
       ]
     },
@@ -945,9 +1004,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/technical-architect.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/technical-architect.md",
-      "activationPath": ".agents/roles/technical-architect.md",
+      "sourcePath": "roles/project-dev/technical-architect",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/technical-architect",
+      "activationPath": ".agents/roles/technical-architect",
       "originalName": "technical-architect",
       "activeName": "technical-architect",
       "requested": false,
@@ -957,14 +1016,18 @@
       },
       "packageFiles": [
         {
-          "path": "technical-architect.md",
-          "sha256": "0cf62419eb903d146a7fe31231a47d9adc49214b3e7d50f7ca96b9d45777d25f"
+          "path": "GUIDANCE.md",
+          "sha256": "0c2e64a9b9b0d4760ef42b6f8fed60cebdd4f8a07d7ab4c32505093bf8746506"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "85cd20a24f17d8169e17f76a2413f7df8219491343ad538baceca8cd1ce4ce8c"
         }
       ],
       "activeFiles": [
         {
-          "path": "technical-architect.md",
-          "sha256": "0cf62419eb903d146a7fe31231a47d9adc49214b3e7d50f7ca96b9d45777d25f"
+          "path": "ROLE.md",
+          "sha256": "85cd20a24f17d8169e17f76a2413f7df8219491343ad538baceca8cd1ce4ce8c"
         }
       ]
     },
@@ -972,9 +1035,9 @@
       "kind": "role",
       "source": "aix",
       "sourceType": "git",
-      "sourcePath": "roles/project-dev/ux-writer.md",
-      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/ux-writer.md",
-      "activationPath": ".agents/roles/ux-writer.md",
+      "sourcePath": "roles/project-dev/ux-writer",
+      "packagePath": ".agents/packages/workflows/aix/design-plan-execute/roles/project-dev/ux-writer",
+      "activationPath": ".agents/roles/ux-writer",
       "originalName": "ux-writer",
       "activeName": "ux-writer",
       "requested": false,
@@ -984,14 +1047,18 @@
       },
       "packageFiles": [
         {
-          "path": "ux-writer.md",
-          "sha256": "d5fa3718d3e1915c08306db74f1f4244eebf5f7abd09802b8405ce7e0a942d49"
+          "path": "GUIDANCE.md",
+          "sha256": "ad4a6886bb369e5a7c4681b647c94fd1dafbcd039f878d3dc24b2a0344019644"
+        },
+        {
+          "path": "ROLE.md",
+          "sha256": "1b806b5b416c5c2ce2c2932570e671477e4e38a34d8df360a431f6ff2f80164f"
         }
       ],
       "activeFiles": [
         {
-          "path": "ux-writer.md",
-          "sha256": "d5fa3718d3e1915c08306db74f1f4244eebf5f7abd09802b8405ce7e0a942d49"
+          "path": "ROLE.md",
+          "sha256": "1b806b5b416c5c2ce2c2932570e671477e4e38a34d8df360a431f6ff2f80164f"
         }
       ]
     }
@@ -1003,7 +1070,7 @@
       "sourceType": "git",
       "sourceUrl": "https://github.com/tekfoundry/ai-extensions.git",
       "requestedRef": "master",
-      "resolvedCommit": "495f42dc0762d930eb09b6a27fe6b1f114bdd7b5",
+      "resolvedCommit": "6fef645d281c6d5902ff39d9ccf97744fd633f94",
       "sourcePath": "aix/workflows/design-plan-execute",
       "packagePath": ".agents/packages/workflows/aix/design-plan-execute",
       "name": "design-plan-execute",
@@ -1012,28 +1079,31 @@
         {
           "sourcePath": "README.md",
           "targetPath": ".agents/README.md",
-          "sha256": "706ee692466bc0d0b8e9f76ffc54c5dd91b8a4c5dfc07d6b9f39def174676bcc"
+          "sha256": "e3b2814606be5fe0998e8ca74039f626c29d399c0792c341cad9fb8f1ec95148"
         },
         {
           "sourcePath": "plan-example.md",
           "targetPath": ".agents/plan-example.md",
-          "sha256": "8b9b4fb0789eb5dae08d2efa0f501d5c0754da119cb7c01a6506976fca244c85"
+          "sha256": "f009136c3ae3ea382b79ed8c30759913e6cdf5c5000d12757554e39bde7d155d"
         },
         {
           "sourcePath": "workflow.md",
           "targetPath": ".agents/workflow.md",
-          "sha256": "f1b766fdc7a777a4bc7415abad2be7e03c25dc071858eff7f894f3c43dd3d815"
-        },
-        {
-          "sourcePath": "engineering-best-practices.md",
-          "targetPath": ".agents/engineering-best-practices.md",
-          "sha256": "0cfdc9fac8f17a01ddafac8d2fdf2b2fccca1b5240edf536dc2efcd648f7206a"
+          "sha256": "c8727471262893b99f7210186a51d9f9676c7bbb01f977a176610ba37a09cca7"
         }
       ],
       "agentsMd": {
+        "owner": {
+          "kind": "workflow",
+          "name": "design-plan-execute"
+        },
+        "source": "workflow",
+        "sourcePath": "AGENTS.append.md",
         "path": "AGENTS.md",
         "marker": "aix:workflow design-plan-execute",
-        "sha256": "06d4490008a72035d96970dbba630538e589b3fa5dc405ee67cc77d484117a40"
+        "sourceSha256": "05994d830fb00b35cc28354a5e45c35eb1d4e5c05342bfe02edf7832fcb80c93",
+        "renderedSha256": "24a104269fc4a547dfca642a67366722331da8f032db29b7ff37e6ea38a518fc",
+        "installedSha256": "24a104269fc4a547dfca642a67366722331da8f032db29b7ff37e6ea38a518fc"
       },
       "skills": [
         {
@@ -1107,39 +1177,43 @@
       ],
       "roles": [
         {
-          "sourcePath": "roles/project-dev/documentation-specialist.md",
+          "sourcePath": "roles/project-dev/documentation-specialist",
           "activeName": "documentation-specialist"
         },
         {
-          "sourcePath": "roles/project-dev/implementation-engineer.md",
+          "sourcePath": "roles/project-dev/implementation-engineer",
           "activeName": "implementation-engineer"
         },
         {
-          "sourcePath": "roles/project-dev/product-designer.md",
+          "sourcePath": "roles/project-dev/product-designer",
           "activeName": "product-designer"
         },
         {
-          "sourcePath": "roles/project-dev/product-strategist.md",
-          "activeName": "product-strategist"
+          "sourcePath": "roles/project-dev/product-owner",
+          "activeName": "product-owner"
         },
         {
-          "sourcePath": "roles/project-dev/quality-engineer.md",
+          "sourcePath": "roles/project-dev/quality-engineer",
           "activeName": "quality-engineer"
         },
         {
-          "sourcePath": "roles/project-dev/requirements-engineer.md",
+          "sourcePath": "roles/project-dev/release-engineer",
+          "activeName": "release-engineer"
+        },
+        {
+          "sourcePath": "roles/project-dev/requirements-engineer",
           "activeName": "requirements-engineer"
         },
         {
-          "sourcePath": "roles/project-dev/security-engineer.md",
+          "sourcePath": "roles/project-dev/security-engineer",
           "activeName": "security-engineer"
         },
         {
-          "sourcePath": "roles/project-dev/technical-architect.md",
+          "sourcePath": "roles/project-dev/technical-architect",
           "activeName": "technical-architect"
         },
         {
-          "sourcePath": "roles/project-dev/ux-writer.md",
+          "sourcePath": "roles/project-dev/ux-writer",
           "activeName": "ux-writer"
         }
       ],
@@ -1190,7 +1264,7 @@
         },
         {
           "path": "templates/plan.md",
-          "sha256": "a0f6f16720cd3b743faa00aff4949a95e186a956a5706f8a6e3697a58ab3bfb7"
+          "sha256": "65dd82d323bb49c4dec03c7862d75d67785a197142ddd1412ffa48c6830bda2f"
         },
         {
           "path": "templates/product-summary.md",
@@ -1206,7 +1280,7 @@
         },
         {
           "path": "templates/sections/phase.md",
-          "sha256": "57903eb7178e02306d75df2ef10c09aa04f524b80096b6df9a5952703b93fa86"
+          "sha256": "5df038b242e2f746793010ae4941f1714485c2d5e411169d33790fc3e8f25635"
         },
         {
           "path": "templates/sections/promotion-to-design.md",
@@ -1226,89 +1300,216 @@
         },
         {
           "path": "templates/sections/task.md",
-          "sha256": "56ab8b931867c2583deece51f98a9224f496abdfaab02e4b75117cb30c0ab137"
+          "sha256": "6d9d3df5ec5f07ca140e2be7fe38ed92d6bb1c7f4b48c7b1d144feaabedacbe3"
         },
         {
           "path": "templates/sections/verification.md",
           "sha256": "b16deb0bd8140a1d0efc7426ba728db489a2412e792df75cf625fd157540e292"
         }
       ],
+      "guidance": [
+        {
+          "path": "guidance/activities/documentation.md",
+          "sha256": "00d6933ba135addd4cdcd52b91812474719224023038d1c5d9949640cfaf275d"
+        },
+        {
+          "path": "guidance/activities/implementation.md",
+          "sha256": "b48c693824ba16c9d067026b86535b3b6435ee0d7a1e0a3f1aa89f42a17f39e3"
+        },
+        {
+          "path": "guidance/activities/planning.md",
+          "sha256": "9c7e34a64ae2f9a702faab4f3a01c041f38421bdc3646f716bf7b1991292e2a3"
+        },
+        {
+          "path": "guidance/activities/review.md",
+          "sha256": "854492790637b823cd626f9b1443d3d9adc9e926e4c4f79487f90c3b5455d6b5"
+        },
+        {
+          "path": "guidance/activities/verification.md",
+          "sha256": "c6f555cae4a61ccb5a5cb68ceb8618d8bb3faefeb13cb88131b15a3e2961feab"
+        },
+        {
+          "path": "guidance/README.md",
+          "sha256": "c21bf2203f1368976275fc8a4c24509eb18314bf64c427e816e19b4667571b81"
+        },
+        {
+          "path": "guidance/shared.md",
+          "sha256": "1d85ab622fd9330b83f80e3742414101850e151c1be7560e63d26dda12734add"
+        },
+        {
+          "path": "guidance/troubleshooting.md",
+          "sha256": "7e68ea5f0b1529a4c40ad3fac0610140e25fefd4e8af074f04625dc01248455c"
+        }
+      ],
+      "team": {
+        "path": "team.md",
+        "version": "2",
+        "sha256": "919424e4becdb73b148165afbac051266a27fa9572d15f16378137d49fad0a6c"
+      },
       "packageFiles": [
         {
           "path": "AGENTS.append.md",
-          "sha256": "a80d997269ce3a63b04e0fd95824537551467e15ee3e599dccadaf7d34428383"
+          "sha256": "05994d830fb00b35cc28354a5e45c35eb1d4e5c05342bfe02edf7832fcb80c93"
+        },
+        {
+          "path": "claude-dogfooding-prompts.md",
+          "sha256": "99bcf88661318a7a3aee1cae9cda82b3b4477b27c76f45ef10cc7b6f95f3de18"
+        },
+        {
+          "path": "codex-dogfooding-prompts.md",
+          "sha256": "1a6e666546d507564524f3fec5e9dd453bbb337be8937af12d6f411984a91304"
+        },
+        {
+          "path": "delegation-protocol.md",
+          "sha256": "70103630f56433282d075b15f76d9fb3effd85dd2db53baab02858ae7a9008ae"
         },
         {
           "path": "engineering-best-practices.md",
           "sha256": "0cfdc9fac8f17a01ddafac8d2fdf2b2fccca1b5240edf536dc2efcd648f7206a"
         },
         {
+          "path": "guidance/activities/documentation.md",
+          "sha256": "00d6933ba135addd4cdcd52b91812474719224023038d1c5d9949640cfaf275d"
+        },
+        {
+          "path": "guidance/activities/implementation.md",
+          "sha256": "b48c693824ba16c9d067026b86535b3b6435ee0d7a1e0a3f1aa89f42a17f39e3"
+        },
+        {
+          "path": "guidance/activities/planning.md",
+          "sha256": "9c7e34a64ae2f9a702faab4f3a01c041f38421bdc3646f716bf7b1991292e2a3"
+        },
+        {
+          "path": "guidance/activities/review.md",
+          "sha256": "854492790637b823cd626f9b1443d3d9adc9e926e4c4f79487f90c3b5455d6b5"
+        },
+        {
+          "path": "guidance/activities/verification.md",
+          "sha256": "c6f555cae4a61ccb5a5cb68ceb8618d8bb3faefeb13cb88131b15a3e2961feab"
+        },
+        {
+          "path": "guidance/README.md",
+          "sha256": "c21bf2203f1368976275fc8a4c24509eb18314bf64c427e816e19b4667571b81"
+        },
+        {
+          "path": "guidance/shared.md",
+          "sha256": "1d85ab622fd9330b83f80e3742414101850e151c1be7560e63d26dda12734add"
+        },
+        {
+          "path": "guidance/troubleshooting.md",
+          "sha256": "7e68ea5f0b1529a4c40ad3fac0610140e25fefd4e8af074f04625dc01248455c"
+        },
+        {
           "path": "plan-example.md",
-          "sha256": "8b9b4fb0789eb5dae08d2efa0f501d5c0754da119cb7c01a6506976fca244c85"
+          "sha256": "f009136c3ae3ea382b79ed8c30759913e6cdf5c5000d12757554e39bde7d155d"
         },
         {
           "path": "README.md",
-          "sha256": "706ee692466bc0d0b8e9f76ffc54c5dd91b8a4c5dfc07d6b9f39def174676bcc"
+          "sha256": "e3b2814606be5fe0998e8ca74039f626c29d399c0792c341cad9fb8f1ec95148"
         },
         {
-          "path": "roles/project-dev/documentation-specialist.md",
-          "sha256": "7d5dec9908903050362b58dc5dca37796e6bf4257d0123557a0cb2586139a471"
+          "path": "roles/project-dev/documentation-specialist/GUIDANCE.md",
+          "sha256": "79c75aed73868295869e4805e2ad33a0e9509b63c82e750c01261f2778ae2de6"
         },
         {
-          "path": "roles/project-dev/implementation-engineer.md",
-          "sha256": "1bd2c0d775b94dba1ffdc0ea7d13abe0159035b851e41b10dad6b88031bbc2d2"
+          "path": "roles/project-dev/documentation-specialist/ROLE.md",
+          "sha256": "afe534ebad1b80545a010e0ab3dc5501cd8555a7d47e5a2b054bbb92fb459868"
         },
         {
-          "path": "roles/project-dev/product-designer.md",
-          "sha256": "ff8477b48882c998dabe4ffe4414e24a87d76cd43302032d6167a6ff840fb64e"
+          "path": "roles/project-dev/implementation-engineer/GUIDANCE.md",
+          "sha256": "1796eb771fa687cac994b66ae3844dfa7b82bec02266d3fa239b7cc0e5ea2196"
         },
         {
-          "path": "roles/project-dev/product-strategist.md",
-          "sha256": "b511131188e61b569778d628e96ce3a66228a36d605c8c681a0f4ddd55612bc0"
+          "path": "roles/project-dev/implementation-engineer/ROLE.md",
+          "sha256": "93a74c7ebc6c0f35617ae523fe5d5647d8ac486f81f9e8948099260ae3794343"
         },
         {
-          "path": "roles/project-dev/quality-engineer.md",
-          "sha256": "1ff38ddc921e1c61bcf73fb345e4691581fde21e1c3a05e365f75c751508ee62"
+          "path": "roles/project-dev/product-designer/GUIDANCE.md",
+          "sha256": "1c55fb4331f52673ad00d871f35e0a672c969ce55e1c49504cf8de38ec5cf9e4"
         },
         {
-          "path": "roles/project-dev/requirements-engineer.md",
-          "sha256": "661ef92fa4279fa3eb9732dd4ec3c00eb8e4aeae6125f1b2f12642a7aa521d93"
+          "path": "roles/project-dev/product-designer/ROLE.md",
+          "sha256": "78f76e8d2064a7dca7213446108a3a0d8c7ac49382325c11aeaf37a41286401f"
         },
         {
-          "path": "roles/project-dev/security-engineer.md",
-          "sha256": "3ddc95b5dfebfabc268c376cc0a5c40e4651fa847855addb7bd1aa99bca25184"
+          "path": "roles/project-dev/product-owner/GUIDANCE.md",
+          "sha256": "41f5b976c8d44188b58f256e6748b0beebfcc4e65868a1ff0e513b458c94a4c3"
         },
         {
-          "path": "roles/project-dev/technical-architect.md",
-          "sha256": "0cf62419eb903d146a7fe31231a47d9adc49214b3e7d50f7ca96b9d45777d25f"
+          "path": "roles/project-dev/product-owner/ROLE.md",
+          "sha256": "ce33762112517810915b00a14c33439cc26932521167cac98815ce1fce159045"
         },
         {
-          "path": "roles/project-dev/ux-writer.md",
-          "sha256": "d5fa3718d3e1915c08306db74f1f4244eebf5f7abd09802b8405ce7e0a942d49"
+          "path": "roles/project-dev/quality-engineer/GUIDANCE.md",
+          "sha256": "dc6d60f421eea8a62431d38c8a192da785ea954a90b11005aa9d3b4c8339d40c"
+        },
+        {
+          "path": "roles/project-dev/quality-engineer/ROLE.md",
+          "sha256": "d3ed9db34a65f471a306cb0e8282d31df7dec994ad3e64cbe2705ab6f8c76db7"
+        },
+        {
+          "path": "roles/project-dev/release-engineer/GUIDANCE.md",
+          "sha256": "78a60f7e2e4362b3165fee0571d61f2549573131a60154ba235a4d3266737616"
+        },
+        {
+          "path": "roles/project-dev/release-engineer/ROLE.md",
+          "sha256": "ad0e84bc4c8ff0c9d96586118acc033bc55bc5a71d2ee98e487eed4835a382bb"
+        },
+        {
+          "path": "roles/project-dev/requirements-engineer/GUIDANCE.md",
+          "sha256": "7a722250eb5de95ffb6df4e723746b4fa2e8b48d35dbc3185619d236f4c75623"
+        },
+        {
+          "path": "roles/project-dev/requirements-engineer/ROLE.md",
+          "sha256": "47d5304a88604e8ccebb2653174af84232bb50339633c8773fc584e94da219b3"
+        },
+        {
+          "path": "roles/project-dev/security-engineer/GUIDANCE.md",
+          "sha256": "fe25e13ae0ab418b658daea04048d3c670213e1fa6d26c938c9e6e96f41e4acd"
+        },
+        {
+          "path": "roles/project-dev/security-engineer/ROLE.md",
+          "sha256": "2c0305a07e6132cb6facf2ae59e2604adda42c86d78b99a2977b197594e81574"
+        },
+        {
+          "path": "roles/project-dev/technical-architect/GUIDANCE.md",
+          "sha256": "0c2e64a9b9b0d4760ef42b6f8fed60cebdd4f8a07d7ab4c32505093bf8746506"
+        },
+        {
+          "path": "roles/project-dev/technical-architect/ROLE.md",
+          "sha256": "85cd20a24f17d8169e17f76a2413f7df8219491343ad538baceca8cd1ce4ce8c"
+        },
+        {
+          "path": "roles/project-dev/ux-writer/GUIDANCE.md",
+          "sha256": "ad4a6886bb369e5a7c4681b647c94fd1dafbcd039f878d3dc24b2a0344019644"
+        },
+        {
+          "path": "roles/project-dev/ux-writer/ROLE.md",
+          "sha256": "1b806b5b416c5c2ce2c2932570e671477e4e38a34d8df360a431f6ff2f80164f"
         },
         {
           "path": "skills/brainstorming-skill/README.md",
-          "sha256": "114d87b4ab74be0fc83f25da5e69fb5af4dcc5791e11bfbaa34ac840fb804ed3"
+          "sha256": "d1c8ee03c677d02e268245139b215c8e14878e7956f37ccbbf1620a278ba71d5"
         },
         {
           "path": "skills/brainstorming-skill/SKILL.md",
-          "sha256": "a9733a149f7aa9c957201c30007cc05c3fd5fce85779f35271005379826abe62"
+          "sha256": "77c45da187411e132f570ee15619e9e3f11d096ede70058acfb106a7ed4c58e9"
         },
         {
           "path": "skills/code-review-refactor/README.md",
-          "sha256": "ef73235cac70cea4777650710943b864a7ed6ffb5424a812aa251bb1fce6ee0c"
+          "sha256": "31cda4d4acd0a474d7dc78e3b169027ff468e8576425d032f9d2a6a560cde1df"
         },
         {
           "path": "skills/code-review-refactor/SKILL.md",
-          "sha256": "6e2bd2a386d2e4075aed2267310750b7fa2aff29b068de18a0837e08fd36af0c"
+          "sha256": "0bfd62fb845e2ece358a27d37dd976374ad3d63d68ec4f4da62d66a068950c4a"
         },
         {
           "path": "skills/delegate-to-role/README.md",
-          "sha256": "f79ec334bc2475d54e847c41189af23e2bf5d51279fdb088b8b4e7c9fe85b3ba"
+          "sha256": "1a7c75c90775a24536b425538e5e41241096b5af9d1e741846746d7c8b9dbb0b"
         },
         {
           "path": "skills/delegate-to-role/SKILL.md",
-          "sha256": "e91386508e7e09368ed97cd6cff51918f0d9d19a32e49e1dc15fdfc2ce68dc2a"
+          "sha256": "ae60c0467f0049cfd59a77914cbc1c3978e960d6a47509d30fe2b8d36fdaa058"
         },
         {
           "path": "skills/design-create/agents/openai.yaml",
@@ -1316,11 +1517,11 @@
         },
         {
           "path": "skills/design-create/README.md",
-          "sha256": "b24dfd79a13cb291d72e122b24aac6d856d80fa1445104b8e22c39f0775a026e"
+          "sha256": "30bd98d79e6a468c5db437cbf52006eda8a4d28a2cb73c45b64ea6aec6f84d09"
         },
         {
           "path": "skills/design-create/SKILL.md",
-          "sha256": "eaf3a784076d6f5baefb2d696cf96c10004aef39e53a43ec540ab8cbb91d590c"
+          "sha256": "0909bbab327b0ac6521ebfaf00645f8afe65515a0709553261ed15d77c9c7c5c"
         },
         {
           "path": "skills/design-promote/agents/openai.yaml",
@@ -1328,11 +1529,11 @@
         },
         {
           "path": "skills/design-promote/README.md",
-          "sha256": "fc21034bf8f4a4af57f31ec2cd0eab8c7918ca805582d185fda32226c213114a"
+          "sha256": "c73551f0c0aa05f0b374c4fd7719509b0395b2bf1d031d244efa7266f783076c"
         },
         {
           "path": "skills/design-promote/SKILL.md",
-          "sha256": "5bc2b984a0281d01b28031496ed56e96d220bf22ee7dfbfb7a6673aacf998e3a"
+          "sha256": "75658b816d65b1dc3f7fc83e2ef947c684383311c033d938ba681ed01c744cd5"
         },
         {
           "path": "skills/phase-execute/agents/openai.yaml",
@@ -1340,11 +1541,11 @@
         },
         {
           "path": "skills/phase-execute/README.md",
-          "sha256": "0e0a2fd969215d6d7dafc534f72a9e2bc025abd4f42a21f96d06a018c5a5835c"
+          "sha256": "0729f9e6fb85f556c520ae1d988b3ef42192f8e2d355aba498cd971731994b09"
         },
         {
           "path": "skills/phase-execute/SKILL.md",
-          "sha256": "c58f90652e025c5c1a1bb1d096a2ade107d81b3b9c8bfe0d51ce4bcd76953f1d"
+          "sha256": "100dab67649b38435b947b86e128bf4033ad5a2d413ca491be2ddfaafefa63fa"
         },
         {
           "path": "skills/plan-activate/agents/openai.yaml",
@@ -1352,11 +1553,11 @@
         },
         {
           "path": "skills/plan-activate/README.md",
-          "sha256": "def972db276230928e59cd014c5cfbaeda6523562825b10354967235e3df04e4"
+          "sha256": "01b0abca268e7b1bcee777f6472581e787ab04e880ea3e85f127bc9afc803fdd"
         },
         {
           "path": "skills/plan-activate/SKILL.md",
-          "sha256": "d9ee502d087f0f73c14eabefa5f06d64f2a7bc9d4c1ead6cb4ed98c82a92ea51"
+          "sha256": "524956f5c90c1274cd35b1dfadb589657f20f86a5171f4b6b54f4586f01fa4f5"
         },
         {
           "path": "skills/plan-complete/agents/openai.yaml",
@@ -1364,11 +1565,11 @@
         },
         {
           "path": "skills/plan-complete/README.md",
-          "sha256": "eb36a6cbc9c4e3c3d3dc6522ef4650b1e5619d614bc63dc77c7c48f75412a62d"
+          "sha256": "55a64d5f296bbdbeb3c48d7c942c48dea235579141676808829b66510fc6745d"
         },
         {
           "path": "skills/plan-complete/SKILL.md",
-          "sha256": "11ff149c386910b866146b0d0152af047417466cfb498bc42a26b3e0707bed4d"
+          "sha256": "87765f299ad2ba1a4543e6eabf0c721edabbf63306750c13c5e2bc86c0846756"
         },
         {
           "path": "skills/plan-create/agents/openai.yaml",
@@ -1376,11 +1577,11 @@
         },
         {
           "path": "skills/plan-create/README.md",
-          "sha256": "a8d1a0dca10bacf6e0734ae04c8a00fa5265c3872fe5f123ac27efc8d1e56ebe"
+          "sha256": "bd6f06075e5faf295435a5b823a5969a7fc99a6515c5e55f0f3a2727a585ea0c"
         },
         {
           "path": "skills/plan-create/SKILL.md",
-          "sha256": "d9ccb16b882be508b9618c2bf3d85397e9d14c26c9e96d452cea7480363544d1"
+          "sha256": "484df062adc09da8bceb50f57f048abeafce103503c5b7bb69ba2f81f3cba41f"
         },
         {
           "path": "skills/plan-defer/agents/openai.yaml",
@@ -1388,11 +1589,11 @@
         },
         {
           "path": "skills/plan-defer/README.md",
-          "sha256": "2a27127571634c51a4eff72830fc331d338ff19e207089ef31553366c0281133"
+          "sha256": "5d0bbd69e57c83a85262c97502bd10cef1f20008e5b0ec8ee842e195bf02965d"
         },
         {
           "path": "skills/plan-defer/SKILL.md",
-          "sha256": "cd6e409f744c1ba34e368c581ec2652ae4f2760a1d649d8cce05f6e3fe75d552"
+          "sha256": "e11aa7f6368ea3244a1a9f6f94e1ee64381c3d9ecab22a1062aa4b11877d8cf5"
         },
         {
           "path": "skills/plan-execute/agents/openai.yaml",
@@ -1400,11 +1601,11 @@
         },
         {
           "path": "skills/plan-execute/README.md",
-          "sha256": "c1ccfd1cfb93f6948c7f6d64a10b98205f630a180840151b98ed00cff6a63b43"
+          "sha256": "3c3008e1b19c7174b805fc6a4ccb12cbf7855b9f1573967c4eaeb5e9056df633"
         },
         {
           "path": "skills/plan-execute/SKILL.md",
-          "sha256": "afb32b440d99dad4a2f03ff04d6995f33506362406a46de70e588fa4609a96a3"
+          "sha256": "85f8479977a4a506a5a067e27a72870260bc05863f00afb52931e34d4348b447"
         },
         {
           "path": "skills/plan-review/agents/openai.yaml",
@@ -1412,11 +1613,11 @@
         },
         {
           "path": "skills/plan-review/README.md",
-          "sha256": "f2e40aece0fb292874754c0d98664f5545c4599c8ec08f3b446320b054e36fb6"
+          "sha256": "1900eb10c9b117349290f251ad58bb7d4d20c9fb9993ff6ca26ef83f0367a51a"
         },
         {
           "path": "skills/plan-review/SKILL.md",
-          "sha256": "3f578cc8d958ac75a4d6f6435873a142ec55d5989802f4d7ed795784ca426b75"
+          "sha256": "d18acefd56b87751ae1772c46db1f999de4f5ab2ac212331b8a8bf351c34accb"
         },
         {
           "path": "skills/plan-update/agents/openai.yaml",
@@ -1424,11 +1625,11 @@
         },
         {
           "path": "skills/plan-update/README.md",
-          "sha256": "a5daf0ce13909ffe1a3598ce962dafae7e52baf2fb1fa6cde828206c66e4185e"
+          "sha256": "7e39215972c9231c5816fb1c6a36535770b56dd29c5553cc68fae8a26b0fcdf4"
         },
         {
           "path": "skills/plan-update/SKILL.md",
-          "sha256": "f4e601bbc10ab9f63e1a88af7c31b84842d4e546cbdf49e2cbd03e43a39f17d4"
+          "sha256": "6a855e42b43fa42a17ff2e9348e6dcbcbdcfa4553444c7574e509eca20fc8e89"
         },
         {
           "path": "skills/project-init/agents/openai.yaml",
@@ -1436,11 +1637,11 @@
         },
         {
           "path": "skills/project-init/README.md",
-          "sha256": "527d48c14292b88478f2a3c69e1b316e34275287c3f6fe3039d06d971ccd09c8"
+          "sha256": "d158c116b710742c00e6dc071664e0befa5ce6baf1dbf9e1c2f3d3c17ba7fc35"
         },
         {
           "path": "skills/project-init/SKILL.md",
-          "sha256": "c365ce5162dc9ae05eb9cdea5590dc1b9870f8e1894c199e0ad0aab30ad4cd15"
+          "sha256": "0fb65ae8af6b3e831c0f32862796aff5bce1427745976cc091ff80ac9424f9b8"
         },
         {
           "path": "skills/review-and-refresh-docs/agents/openai.yaml",
@@ -1448,11 +1649,11 @@
         },
         {
           "path": "skills/review-and-refresh-docs/README.md",
-          "sha256": "662cc9425337953998ab4602dec4a34964e738c5fbf0b84759238987ff874b6e"
+          "sha256": "31c725d46fef236fb9307309ea3a0fa61154b80f13841820d36437c5d4b6c884"
         },
         {
           "path": "skills/review-and-refresh-docs/SKILL.md",
-          "sha256": "d328e9d3ef6733d6ab3eb4d43e1cef564aef37beaa8f7e3ac94e887ee46a711e"
+          "sha256": "454e447ad7424539f8acf059c6b5b3e1d6344347456e4cb1f07fd7b4e68a6375"
         },
         {
           "path": "skills/task-execute/agents/openai.yaml",
@@ -1460,11 +1661,11 @@
         },
         {
           "path": "skills/task-execute/README.md",
-          "sha256": "e5faaa35186382df774d04018ee903a1f13081c72ea6f98b672de4e7202caf43"
+          "sha256": "fd5e8911573d374ca5af22a18684ea8e0871565d92da22cedb609e4c2a54eda0"
         },
         {
           "path": "skills/task-execute/SKILL.md",
-          "sha256": "ea3065099777d177e168e0563752f1a9a71d298909228554c3fe9aeb86e78cbe"
+          "sha256": "04a3e140067353b68e4507a2ec7cf08e865110dad1651176080e3d761e82785e"
         },
         {
           "path": "skills/work-verify/agents/openai.yaml",
@@ -1472,11 +1673,15 @@
         },
         {
           "path": "skills/work-verify/README.md",
-          "sha256": "329296f92f767cf25162b092f4b0571ab711c371782d8726e1524991e08635a9"
+          "sha256": "00d9d7271e0ed0bf994c17922598c584a7adaa4d4e0c2d6bb32cfa3af163f287"
         },
         {
           "path": "skills/work-verify/SKILL.md",
-          "sha256": "c252b159f4cb1d849d79e005815af3f04bb16edff61739a7334cd39c92146cb0"
+          "sha256": "f66a49f67cbff827625e09ec4cd22570807e224d2fdf7f45ae9be349736e018f"
+        },
+        {
+          "path": "team.md",
+          "sha256": "919424e4becdb73b148165afbac051266a27fa9572d15f16378137d49fad0a6c"
         },
         {
           "path": "templates/competitive-analysis.md",
@@ -1524,7 +1729,7 @@
         },
         {
           "path": "templates/plan.md",
-          "sha256": "a0f6f16720cd3b743faa00aff4949a95e186a956a5706f8a6e3697a58ab3bfb7"
+          "sha256": "65dd82d323bb49c4dec03c7862d75d67785a197142ddd1412ffa48c6830bda2f"
         },
         {
           "path": "templates/product-summary.md",
@@ -1540,7 +1745,7 @@
         },
         {
           "path": "templates/sections/phase.md",
-          "sha256": "57903eb7178e02306d75df2ef10c09aa04f524b80096b6df9a5952703b93fa86"
+          "sha256": "5df038b242e2f746793010ae4941f1714485c2d5e411169d33790fc3e8f25635"
         },
         {
           "path": "templates/sections/promotion-to-design.md",
@@ -1560,7 +1765,7 @@
         },
         {
           "path": "templates/sections/task.md",
-          "sha256": "56ab8b931867c2583deece51f98a9224f496abdfaab02e4b75117cb30c0ab137"
+          "sha256": "6d9d3df5ec5f07ca140e2be7fe38ed92d6bb1c7f4b48c7b1d144feaabedacbe3"
         },
         {
           "path": "templates/sections/verification.md",
@@ -1568,11 +1773,11 @@
         },
         {
           "path": "workflow.json",
-          "sha256": "124a8754af18b00b2badba63b89ba7b79b97ad9cbbcafa236adbcd757293f1ae"
+          "sha256": "b0a9c4d58f3e125e656d29f67275e431c9c07344842ea1326c39e3e1c682e039"
         },
         {
           "path": "workflow.md",
-          "sha256": "f1b766fdc7a777a4bc7415abad2be7e03c25dc071858eff7f894f3c43dd3d815"
+          "sha256": "c8727471262893b99f7210186a51d9f9676c7bbb01f977a176610ba37a09cca7"
         }
       ]
     }

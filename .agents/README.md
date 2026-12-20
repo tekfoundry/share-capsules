@@ -1,4 +1,4 @@
-![Design, Plan, Execute workflow overview](https://raw.githubusercontent.com/tekfoundry/ai-extensions/master/assets/design_plan_execute_about.png)
+![Design-Plan-Execute workflow for repeatable design, planning, implementation, verification, and documentation](https://raw.githubusercontent.com/tekfoundry/ai-extensions/master/assets/design_plan_execute_about.png)
 
 # Design, Plan, Execute
 
@@ -12,18 +12,19 @@ with the code.
 
 ## Quick Start
 
-`design-plan-execute` is installed by default when you initialize a project
-with `aix`:
+Initialize package-management state, then install the default
+`design-plan-execute` workflow:
 
 ```bash
 aix init
+aix workflow install
 ```
 
-Use a direct workflow install when a project was not initialized with the
-default workflow, or when you need to install it from a specific source:
+Use a direct workflow install when you need to install it from a specific
+source:
 
 ```bash
-aix workflow install https://github.com/tekfoundry/ai-extensions/tree/master/aix/workflows/design-plan-execute aix
+aix workflow install aix/workflows/design-plan-execute
 ```
 
 Check whether your installed workflow has pending upstream changes:
@@ -53,13 +54,27 @@ aix status
 aix verify
 ```
 
+## Selective PM execution
+
+The project-manager schedules cohesive task groups from declared role scopes,
+dependencies, shared artifacts, and host capacity. Related work stays in one
+group with a persisted rationale and runs sequentially; independent groups may
+run in parallel when their claims do not overlap. Parent-workspace integration
+is always serialized. Queued, held, conflict, and recovery decisions remain in
+the local PM runtime so the PM can explain why work waited or split.
+
+Native hosts that report limited, unknown, or changed concurrency reduce
+parallelism. Missing workspace or managed-integration capabilities fail closed
+for change-producing work. Host-specific worker names and UI may differ, but
+the AIX grouping, isolation, lock, and recovery rules remain the same.
+
 After initialization or workflow installation, `aix` updates the project:
 
 1. `AGENTS.md` gets a managed block marked
    `aix:workflow design-plan-execute`.
-2. `.agents/` gets the workflow router, lifecycle rules, engineering guidance,
-   and workflow skills. These are reusable process files for agent-assisted
-   development.
+2. `.agents/` gets the workflow router, lifecycle rules, focused guidance
+   origins, role guidance, and workflow skills. These are reusable process
+   files for agent-assisted development.
 3. The workflow installs the reusable files listed in
    [Included Files](#included-files).
 4. `_docs/` gets the standard project documentation structure when directories
@@ -82,26 +97,34 @@ This workflow installs these roles:
 
 | Role name | Example prompts | What it does |
 | --- | --- | --- |
-| [`product-strategist`](roles/project-dev/product-strategist.md) | "Use product-strategist to review this feature idea."<br>"Should this idea become a plan, or should we narrow it first?"<br>"Compare these feature ideas by user value and sequencing." | Generates and evaluates product ideas, audience fit, scope, tradeoffs, and sequencing before planned work is accepted. |
-| [`product-designer`](roles/project-dev/product-designer.md) | "Use product-designer to review this workflow."<br>"Review this plan's user flow and accessibility before implementation."<br>"Does this prompt flow have clear states, recovery paths, and layout hierarchy?" | Reviews user flows, interaction design, accessibility, layout hierarchy, prototypes, terminal UX, and design-system fit before product-facing work is finalized. |
-| [`requirements-engineer`](roles/project-dev/requirements-engineer.md) | "Use requirements-engineer to refine this Design Intent."<br>"Are the requirements, non-goals, and acceptance signals ready?"<br>"Find open decisions before we draft phases." | Turns accepted product vision into requirements, non-goals, boundaries, acceptance signals, and plan-readiness evidence before implementation phases are drafted. |
-| [`technical-architect`](roles/project-dev/technical-architect.md) | "Use technical-architect to review this plan."<br>"Do these module boundaries and runtime contracts look ready for implementation?"<br>"Split this design into maintainable implementation phases." | Reviews system design, component boundaries, runtime contracts, integration choices, and maintainability tradeoffs before implementation phases are finalized. |
-| [`security-engineer`](roles/project-dev/security-engineer.md) | "Use security-engineer to review this plan."<br>"Do these install and update safeguards cover local drift and trust boundaries?"<br>"Review the security risks before closeout." | Reviews trust boundaries, secrets, authorization, destructive operations, dependency risk, and safety-sensitive behavior before implementation or closeout. |
-| [`ux-writer`](roles/project-dev/ux-writer.md) | "Use ux-writer to review this command output."<br>"Check this plan's labels, errors, empty states, and README copy."<br>"Does this onboarding text tell users what to do next?" | Reviews labels, prompts, errors, empty states, onboarding copy, README language, and developer-facing text before release. |
-| [`quality-engineer`](roles/project-dev/quality-engineer.md) | "Use quality-engineer to plan verification."<br>"Check this phase for regression risk and validation gaps."<br>"Do these checks prove the acceptance criteria?" | Reviews verification strategy, regression risk, acceptance evidence, gaps, and residual risk before implementation phases or closeout are treated as complete. |
-| [`documentation-specialist`](roles/project-dev/documentation-specialist.md) | "Use documentation-specialist for this docs impact review."<br>"Where should this current-state behavior be documented?"<br>"Does the implementation match the knowledge base and active plan?" | Reviews documentation impact, `_docs` placement, knowledge-base promotion needs, current-state accuracy, implementation-to-intent drift, links, and developer-facing documentation before planning or closeout treats docs as current. |
-| [`implementation-engineer`](roles/project-dev/implementation-engineer.md) | "Use implementation-engineer to split this phase into tasks."<br>"Check whether this task is ready for task-execute."<br>"What files, tests, docs, and risks should this implementation touch?" | Reviews implementation task boundaries, sequencing, likely changed areas, code-change readiness, verification handoff, documentation impact, and residual risk before planned work moves into or through execution. |
+| [`product-owner`](roles/project-dev/product-owner/ROLE.md) | "Use product-owner to review this feature idea."<br>"Should this idea become a plan, or should we narrow it first?"<br>"Compare these feature ideas by user value and sequencing." | Owns product intent, backlog ordering, acceptance criteria, audience fit, scope, tradeoffs, and sequencing through delivery. |
+| [`release-engineer`](roles/project-dev/release-engineer/ROLE.md) | "Use release-engineer to review release readiness."<br>"Validate the package and supported hosts." | Reviews CI, builds, packages, artifacts, compatibility, diagnostics, and release safety. |
+| [`product-designer`](roles/project-dev/product-designer/ROLE.md) | "Use product-designer to review this workflow."<br>"Review this plan's user flow and accessibility before implementation."<br>"Does this prompt flow have clear states, recovery paths, and layout hierarchy?" | Reviews user flows, interaction design, accessibility, layout hierarchy, prototypes, terminal UX, and design-system fit before product-facing work is finalized. |
+| [`requirements-engineer`](roles/project-dev/requirements-engineer/ROLE.md) | "Use requirements-engineer to refine this Design Intent."<br>"Are the requirements, non-goals, and acceptance signals ready?"<br>"Find open decisions before we draft phases." | Turns accepted product vision into requirements, non-goals, boundaries, acceptance signals, and plan-readiness evidence before implementation phases are drafted. |
+| [`technical-architect`](roles/project-dev/technical-architect/ROLE.md) | "Use technical-architect to review this plan."<br>"Do these module boundaries and runtime contracts look ready for implementation?"<br>"Split this design into maintainable implementation phases." | Reviews system design, component boundaries, runtime contracts, integration choices, and maintainability tradeoffs before implementation phases are finalized. |
+| [`security-engineer`](roles/project-dev/security-engineer/ROLE.md) | "Use security-engineer to review this plan."<br>"Do these install and update safeguards cover local drift and trust boundaries?"<br>"Review the security risks before closeout." | Reviews trust boundaries, secrets, authorization, destructive operations, dependency risk, and safety-sensitive behavior before implementation or closeout. |
+| [`ux-writer`](roles/project-dev/ux-writer/ROLE.md) | "Use ux-writer to review this command output."<br>"Check this plan's labels, errors, empty states, and README copy."<br>"Does this onboarding text tell users what to do next?" | Reviews labels, prompts, errors, empty states, onboarding copy, README language, and developer-facing text before release. |
+| [`quality-engineer`](roles/project-dev/quality-engineer/ROLE.md) | "Use quality-engineer to plan verification."<br>"Check this phase for regression risk and validation gaps."<br>"Do these checks prove the acceptance criteria?" | Reviews verification strategy, regression risk, acceptance evidence, gaps, and residual risk before implementation phases or closeout are treated as complete. |
+| [`documentation-specialist`](roles/project-dev/documentation-specialist/ROLE.md) | "Use documentation-specialist for this docs impact review."<br>"Where should this current-state behavior be documented?"<br>"Does the implementation match the knowledge base and active plan?" | Reviews documentation impact, `_docs` placement, knowledge-base promotion needs, current-state accuracy, implementation-to-intent drift, links, and developer-facing documentation before planning or closeout treats docs as current. |
+| [`implementation-engineer`](roles/project-dev/implementation-engineer/ROLE.md) | "Use implementation-engineer to split this phase into tasks."<br>"Check whether this task is ready for task-execute."<br>"What files, tests, docs, and risks should this implementation touch?" | Reviews implementation task boundaries, sequencing, likely changed areas, code-change readiness, verification handoff, documentation impact, and residual risk before planned work moves into or through execution. |
 
-The workflow activates these roles under `.agents/roles/`. Remove or update the
-workflow to change them. Do not deactivate them like normal root roles.
+The workflow activates these roles under `.agents/roles/<name>/ROLE.md`.
+Each bundled role also ships `GUIDANCE.md`; active guidance files are
+project-editable and preserved by workflow updates. Remove or update the
+workflow to change the package-managed role contracts. Do not deactivate them
+like normal root roles.
 
 Use roles explicitly when you want bounded specialist judgment, for example
 `Use quality-engineer to plan verification` or
 `Delegate to documentation-specialist for docs impact`. The
 `delegate-to-role` skill resolves named role intent, stops on missing or
-ambiguous role requests, and keeps implicit routing conservative. When the host
-does not provide a clear bounded subagent handoff, delegation uses a
-prompt-overlay fallback.
+ambiguous role requests, and keeps implicit routing conservative. For work
+routed through an active project-manager, the PM must inspect the complete
+host/tool registry before dispatch. Deferred tools count as available tools.
+PM-routed work requires native delegation, and an unavailable or unknown
+`native-worker-creation` or `correlated-results` capability blocks parent
+fallback. Prompt-overlay is allowed for bootstrap before PM activation, direct
+non-PM use, or an explicit developer override.
 
 The parent context remains authoritative for plan state, worktree safety,
 verification review, final decisions, and user-facing reporting. The
@@ -109,6 +132,19 @@ verification review, final decisions, and user-facing reporting. The
 claim that every host runtime treats it as a native agent directory. Host-native
 agent exposure is deferred until an explicit integration command or
 configuration owns that compatibility output.
+
+## Product and release authority
+
+`product-owner` owns product intent, backlog ordering, acceptance criteria,
+scope, prioritization, and product tradeoffs through delivery.
+`release-engineer` owns bounded delivery-system and artifact work, including
+CI, builds, package validation, supported-host compatibility, diagnostics, and
+release safety.
+
+Boss is the human decision principal outside the delegated-role roster and
+worker lifecycle. Boss retains authority for product decisions, priorities,
+risky approvals, exceptions, final acceptance, and release decisions. Boss is
+not a worker or a persisted delegation identity.
 
 ## Installed Skills
 
@@ -389,6 +425,22 @@ and tasks</a>, <a href="plan-example.md#risks">risks</a>, and
 Execution should stay as small as the work allows. Use `task-execute` when you
 want tight control over scope.
 
+### Agent-operational quick reference
+
+Before work, the project-manager records the plan, phase, task, work mode,
+accepted decisions, `owner`, `assigned` actor/run ID, dependencies, and gate.
+The assigned owner changes `⬜️` to `🟨` before work and reports `✅` only with
+implementation and verification evidence; otherwise use `⚠️` with a reason and
+next action. The project-manager reconciles task and phase state, while Boss
+approves Vision, Design Intent, Plan acceptance, Activation, and Closeout.
+Triggers route to procedures but never grant authority.
+
+When a request is unclear or a transition fails, preserve user edits and
+context, do not infer approval or completion, and follow the
+[troubleshooting guide](guidance/troubleshooting.md). See the normative
+[workflow contract](workflow.md) and the [plan example](plan-example.md) for
+metadata and approval-record shapes.
+
 #### 4. Complete the plan
 
 Use `plan-complete` when the implementation is done and you want to close the
@@ -495,10 +547,10 @@ and completed states. Plan updates usually touch sections like
 </blockquote>
 </td>
 <td>
-The agent reads repository instructions, <code>.agents/engineering-best-practices.md</code>,
-relevant knowledge-base docs, and the current worktree. It inspects the requested code
-against the workflow's engineering guidance, reports findings first, then asks
-which findings you want to refactor.
+The agent reads repository instructions, focused role or activity guidance,
+relevant knowledge-base docs, and the current worktree. It inspects the
+requested code against the workflow's review guidance, reports findings first,
+then asks which findings you want to refactor.
 
 Small behavior-preserving fixes can proceed inline after confirmation. Larger
 or cross-cutting refactors are routed into a backlog plan with
@@ -626,8 +678,10 @@ Workflow package files:
   plan.
 - `workflow.md`: reusable workflow lifecycle, work classification, planning,
   verification, and completion rules.
-- `engineering-best-practices.md`: reusable engineering guidance for
-  agent-assisted development.
+- `guidance/README.md`, `guidance/shared.md`,
+  `guidance/troubleshooting.md`, and `guidance/activities/*.md`: workflow-owned
+  shared, recovery, and activity guidance for planning, implementation,
+  verification, review, and documentation.
 - `templates/*.md`: default document templates for workflow artifacts.
 - `templates/sections/*.md`: reusable section templates used inside document
   templates and lifecycle records.
@@ -640,8 +694,8 @@ Installed workflow docs:
 - [Plan example](plan-example.md): complete approved backlog plan showing
   typical structure, section depth, task markers, verification, risks, and
   promotion notes.
-- [Engineering best practices](engineering-best-practices.md): reusable
-  engineering guidance for agent-assisted development.
+- [Guidance](guidance/README.md): workflow-owned shared and activity guidance
+  used as package origins for `aix guidance` commands.
 - [Skills](skills/): reusable workflow skills for plan and task lifecycle work.
 
 Root integration:

@@ -1,6 +1,9 @@
 ---
 name: plan-update
-description: Update an active or backlog implementation plan without executing it. Use when Codex is asked to revise plan scope, task status, risks, verification, lessons, or promotion guidance while preserving backlog/active/completed lifecycle boundaries.
+description: Update an active or backlog implementation plan without executing it. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Plan Update
@@ -8,37 +11,70 @@ description: Update an active or backlog implementation plan without executing i
 Use this skill for plan maintenance only. Do not implement code, activate
 backlog work, or archive completed work from this skill.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Role Collaboration
+
+For PM-routed work, inspect the complete host/tool registry, including
+deferred tools, before dispatch. Native delegation is required. An unknown or
+unavailable required capability blocks parent-session and prompt-overlay
+fallback. The prompt-overlay options below apply only to direct non-PM use,
+bootstrap before PM activation, or explicit developer override.
 
 `plan-update` owns the plan edit. Roles can supply bounded specialist
 judgment, but they do not own lifecycle state, accepted decisions, task
 execution, verification results, or final user-facing reporting.
 
-When `.agents/roles/product-strategist.md` exists and the requested update
+When `.agents/roles/product-owner/ROLE.md` exists and the requested update
 changes product scope, audience, user value, prioritization, sequencing,
 opportunity cost, or product fit, use `delegate-to-role` or a prompt-overlay
-delegation to request bounded product-strategy input.
+delegation to request bounded product-owner input.
 
-When `.agents/roles/product-designer.md` exists and the requested update
+When `.agents/roles/product-designer/ROLE.md` exists and the requested update
 changes user flows, interaction states, accessibility expectations, layout
 hierarchy, terminal UX, prompts, product-facing states, recovery paths, or
 design-system constraints, use `delegate-to-role` or a prompt-overlay
 delegation to request bounded product-design input.
 
-When `.agents/roles/requirements-engineer.md` exists and the requested update
+When `.agents/roles/requirements-engineer/ROLE.md` exists and the requested update
 changes requirements, actors, workflows, inputs, outputs, constraints,
 non-goals, boundaries, acceptance signals, open decisions, Design Intent
 readiness, or implementation-phase constraints, use `delegate-to-role` or a
 prompt-overlay delegation to request bounded requirements input.
 
-When `.agents/roles/technical-architect.md` exists and the requested update
+When `.agents/roles/technical-architect/ROLE.md` exists and the requested update
 changes system boundaries, component contracts, module ownership, runtime
 contracts, integration choices, data flow, persistence, package-management
 behavior, workflow lifecycle behavior, phase order, task boundaries, or
 maintainability tradeoffs, use `delegate-to-role` or a prompt-overlay
 delegation to request bounded architecture input.
 
-When `.agents/roles/security-engineer.md` exists and the requested update
+When `.agents/roles/security-engineer/ROLE.md` exists and the requested update
 changes trust boundaries, secrets, authentication, authorization, permissions,
 dependency or supply-chain risk, local file writes, overwrites, deletes,
 renames, external systems, network access, package trust, source resolution,
@@ -46,27 +82,27 @@ lockfile integrity, no-write guarantees, Security Review expectations, or
 other safety-sensitive behavior, use `delegate-to-role` or a prompt-overlay
 delegation to request bounded security input.
 
-When `.agents/roles/ux-writer.md` exists and the requested update changes
+When `.agents/roles/ux-writer/ROLE.md` exists and the requested update changes
 user-facing or developer-facing text requirements, labels, prompts, command
 help, terminal output, errors, empty states, onboarding copy, README language,
 workflow instructions, release notes, terminology, or docs copy that tells
 users what to do, use `delegate-to-role` or a prompt-overlay delegation to
 request bounded UX writing input.
 
-When `.agents/roles/quality-engineer.md` exists and the requested update
+When `.agents/roles/quality-engineer/ROLE.md` exists and the requested update
 changes verification expectations, acceptance checks, regression-risk notes,
 manual validation, skipped-check rationale, evidence expectations, validation
 gaps, residual risk, or phase success criteria, use `delegate-to-role` or a
 prompt-overlay delegation to request bounded quality input.
 
-When `.agents/roles/documentation-specialist.md` exists and the requested
+When `.agents/roles/documentation-specialist/ROLE.md` exists and the requested
 update changes documentation impact, `_docs` placement, design-promotion
 notes, README or workflow-doc expectations, index-link tasks, current-state
 accuracy risks, documentation follow-up, or closeout docs expectations, use
 `delegate-to-role` or a prompt-overlay delegation to request bounded
 documentation input.
 
-When `.agents/roles/implementation-engineer.md` exists and the requested
+When `.agents/roles/implementation-engineer/ROLE.md` exists and the requested
 update changes task boundaries, phase sequencing, likely changed areas,
 dependencies, implementation risks, verification handoff, documentation
 impact, execution notes, or follow-on work, use `delegate-to-role` or a

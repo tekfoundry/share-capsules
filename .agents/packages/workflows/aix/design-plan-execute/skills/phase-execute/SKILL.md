@@ -1,6 +1,9 @@
 ---
 name: phase-execute
-description: Orchestrate execution of one active-plan phase through bounded `task-execute` work. Use when a user asks to review, complete, or implement a phase in a plan file, including selecting the current phase when no phase is named; repeatedly route concrete tasks through `task-execute` until the phase is complete or a stop condition occurs.
+description: Orchestrate execution of one active-plan phase through bounded `task-execute` work. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Phase Execute
@@ -18,7 +21,40 @@ phase. It sequences task work, owns phase-level integration, reviews
 verification evidence and documentation impact after each task, tracks risks,
 and does not bypass `task-execute`.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Role Collaboration
+
+For PM-routed work, inspect the complete host/tool registry, including
+deferred tools, before dispatch. Native delegation is required. An unknown or
+unavailable required capability blocks parent-session and prompt-overlay
+fallback. The prompt-overlay options below apply only to direct non-PM use,
+bootstrap before PM activation, or explicit developer override.
 
 `phase-execute` owns phase sequencing, integration review, verification
 evidence review, documentation impact, risk tracking, and the decision to stop
@@ -26,7 +62,7 @@ or continue within the selected phase. Roles can supply bounded specialist
 judgment, but they do not own task execution, command execution, plan status,
 or final phase completion decisions.
 
-When `.agents/roles/quality-engineer.md` exists and the phase has meaningful
+When `.agents/roles/quality-engineer/ROLE.md` exists and the phase has meaningful
 verification, regression, manual validation, or residual-risk questions, use
 `delegate-to-role` or a prompt-overlay delegation to request bounded quality
 input. Good triggers include cross-task regression risk, integration checks,
@@ -39,7 +75,7 @@ require `quality-engineer` for direct use. If the role is unavailable or the
 host cannot delegate, continue phase execution yourself by checking the same
 verification and regression concerns.
 
-When `.agents/roles/implementation-engineer.md` exists and phase execution
+When `.agents/roles/implementation-engineer/ROLE.md` exists and phase execution
 depends on task slicing, changed-area ownership, dependency order, integration
 risk, documentation impact, or whether the next task is ready for
 `task-execute`, use `delegate-to-role` or a prompt-overlay delegation to
@@ -102,6 +138,13 @@ Proceed only when all of these are true:
 Ask concise, decision-focused questions for any missing or conflicting information. Do not ask questions that repository inspection can answer. If the phase is already complete, report that with evidence instead of redoing it.
 
 ## 4. Execute
+
+For each task, enforce the canonical transitions: `⬜️ → 🟨` before work,
+then `🟨 → ✅` only after evidence, or `🟨 → ⚠️` with a reason and next action.
+Record owner, assigned actor, transition actor, UTC timestamp, and evidence;
+reconcile stale or conflicting updates through the project-manager. Phase Close
+is agent-controlled only when accepted scope and success criteria are unchanged;
+otherwise escalate to Boss.
 
 For an authorized and ready phase:
 

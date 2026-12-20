@@ -1,6 +1,9 @@
 ---
 name: review-and-refresh-docs
-description: Review implementation reality and refresh `_docs/kb` so current-state project knowledge matches the code, accepted plans, and verified evidence.
+description: Review implementation reality and refresh `_docs/kb` so current-state project knowledge matches the code, accepted plans, and verified evidence. Use as a lifecycle procedure selected by project-manager or a delegated role, or when project-manager is not active.
+metadata:
+  type: skill
+version: "1"
 ---
 
 # Review And Refresh Docs
@@ -13,6 +16,33 @@ This skill reviews implementation reality and refreshes `_docs/kb/` so the
 knowledge base describes the current implemented system. It is the workflow's
 authoritative docs gate.
 
+## Project-Manager Entry Gate
+
+When the active `project-manager` role is present, repo-changing,
+project-mutating, lifecycle-state, planning, verification, documentation, or
+other meaningful AIX project requests should reach this skill only after
+project-manager routing and only when the project-manager or a delegated
+role selects it as the procedure for bounded work.
+Lifecycle skills are role-owned procedures, not default
+direct request entrypoints.
+
+If a direct user request or parent-context continuation reaches this skill
+without PM routing context or a PM Context Packet, stop and route through
+project-manager first. A parent context that received a PM Context Packet may
+route, preserve worktree safety, review returned evidence, and report results;
+parent review is minimal and exception-driven, trusting delegated role evidence
+unless uncertainty, out-of-scope changes, failed tests, incomplete evidence,
+safety-sensitive changes, or another role's need for exact file content gives a
+concrete reason to re-read files. It must not run this lifecycle skill itself
+to implement, verify, change lifecycle state, or perform repo-changing work
+outside the delegated role.
+
+Allowed bypasses are PM Review, tiny informational requests that require no
+file reads, commands, lifecycle state, specialist judgment, or safety-sensitive
+decisions, bootstrapping before project-manager is active, already-routed
+requests carrying PM routing context or a PM Context Packet, and explicit
+developer override.
+
 ## Role Collaboration
 
 `review-and-refresh-docs` owns documentation-system review, knowledge-base
@@ -21,7 +51,7 @@ evidence, and user-facing handoff. Roles can supply bounded domain judgment,
 but they do not own final docs acceptance, plan state, verification approval,
 or lifecycle decisions.
 
-When `.agents/roles/documentation-specialist.md` exists, use
+When `.agents/roles/documentation-specialist/ROLE.md` exists, use
 `delegate-to-role` or a prompt-overlay delegation for documentation-system
 judgment. Good triggers include `_docs/kb` placement, area ownership,
 cross-links, freshness, duplication, stale references, implementation-to-plan
