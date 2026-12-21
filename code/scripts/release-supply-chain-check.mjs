@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { spawn } from 'node:child_process';
-import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { lstat, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { basename, relative, resolve } from 'node:path';
 
 const codeRoot = resolve(import.meta.dirname, '..');
@@ -142,6 +142,9 @@ async function scanTrackedSourceForSecrets() {
 
     for (const relativePath of files) {
         const absolutePath = resolve(repositoryRoot, relativePath);
+        const metadata = await lstat(absolutePath);
+        if (!metadata.isFile()) continue;
+
         const text = await readFile(absolutePath, 'utf8');
         for (const { name, pattern } of patterns) {
             if (pattern.test(text)) {

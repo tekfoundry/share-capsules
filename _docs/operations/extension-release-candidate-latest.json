@@ -1,8 +1,8 @@
 {
   "type": "share-capsules-extension-release-candidate",
   "version": 1,
-  "generated_at": "2026-08-02T19:49:08.256Z",
-  "completed_at": "2026-08-02T19:49:20.581Z",
+  "generated_at": "2026-12-21T00:34:24.721Z",
+  "completed_at": "2026-12-21T00:34:34.744Z",
   "status": "ready-for-manual-web-store-upload",
   "extension": {
     "version": "0.1.4",
@@ -11,8 +11,8 @@
   },
   "artifact": {
     "path": "code/apps/browser-extension/share-capsules-extension-0.1.4-production.zip",
-    "bytes": 617401,
-    "sha256": "4b23b53af4a114ed16933f06cd042535e3003ddb7720414fb10a0860fe42c4f1",
+    "bytes": 620651,
+    "sha256": "049f5ef4a830b959c7fb1183422446d3f98f540581f199ecde36b3b5db66297a",
     "entries": [
       {
         "name": "viewer-frame.css",
@@ -26,8 +26,8 @@
       },
       {
         "name": "viewer-discovery.js",
-        "bytes": 9489,
-        "sha256": "3cefaa1751e05aa908e458544d629d54ff97f7e0e80bf64f5d1ff6f190376dc4"
+        "bytes": 9447,
+        "sha256": "449a35e2efcf131324b7030680c79c8a3d8d6dc2a5c0f4614c7a2264980afbcb"
       },
       {
         "name": "creator-studio.css",
@@ -36,13 +36,13 @@
       },
       {
         "name": "creator-handoff.js",
-        "bytes": 3135,
-        "sha256": "7b619a721d10c0e57029780edaf8737bcff35c92926ea681d87e9b5a41049121"
+        "bytes": 3093,
+        "sha256": "5d22dd6ad2ad7039e80b4a6bb1354c4c2293962af3b03f0d46a7d3dbeaa3535d"
       },
       {
         "name": "studio.js",
-        "bytes": 301447,
-        "sha256": "82f3029a745dd634e41ec685cb653db681053054487b6f95313b3f5f254d8768"
+        "bytes": 303133,
+        "sha256": "482ab3e670ace4d271f2d38a20c75cf28488d87c80cd86b11e15b8bbbb5b0616"
       },
       {
         "name": "viewer-frame.html",
@@ -56,66 +56,66 @@
       },
       {
         "name": "service-worker.js",
-        "bytes": 7460,
-        "sha256": "f8bc52a025154709a79d9c6fc8df1726cc8c9fa8eda1c7b25b1ff6bd5ad9e026"
+        "bytes": 7360,
+        "sha256": "4848f5a86311ae5d306be4ae54ce0f9e169bd6f5c6b6b7a06722c8c617b64873"
       },
       {
         "name": "viewer-frame.js",
-        "bytes": 268165,
-        "sha256": "defdd617988ee2063e6b1ab807b6aa152aa73dd63d47208e776bd9accccf9ba3"
+        "bytes": 269913,
+        "sha256": "ec700e7bcd8f1e4c2797fade7fdc315b3323b30353f166f0acf383dbadb86371"
       }
     ]
   },
   "supply_chain": {
     "path": "_docs/operations/supply-chain-release-check-latest.json",
     "status": "passed",
-    "aggregate_sha256": "1c9bba98173a1d3266cca765c25c0b020dc9b6c567a398db4b2dae5c2d6142c9"
+    "aggregate_sha256": "14c0187d9ed377a4edf86ed74811182554ffd9fdd36165544978e95fcc78fa6d"
   },
   "gates": [
     {
       "name": "npm audit",
       "status": "passed",
-      "duration_ms": 302
+      "duration_ms": 358
     },
     {
       "name": "composer audit",
       "status": "passed",
-      "duration_ms": 329
+      "duration_ms": 404
     },
     {
       "name": "npm test:ts",
       "status": "passed",
-      "duration_ms": 1536
+      "duration_ms": 1343
     },
     {
       "name": "npm typecheck",
       "status": "passed",
-      "duration_ms": 1456
+      "duration_ms": 140
     },
     {
       "name": "npm lint",
       "status": "passed",
-      "duration_ms": 2857
+      "duration_ms": 2459
     },
     {
       "name": "composer lint",
       "status": "passed",
-      "duration_ms": 1578
+      "duration_ms": 588
     },
     {
       "name": "npm format:check",
       "status": "passed",
-      "duration_ms": 3073
+      "duration_ms": 3239
     },
     {
       "name": "production extension build",
       "status": "passed",
-      "duration_ms": 323
+      "duration_ms": 313
     },
     {
       "name": "production supply-chain release check",
       "status": "passed",
-      "duration_ms": 856
+      "duration_ms": 1156
     }
   ],
   "manual_steps": [
