@@ -14,11 +14,7 @@ export const CAPSULE_FIXTURE_CLASSIFICATIONS = Object.freeze([
 export type CapsuleFixtureClassification = (typeof CAPSULE_FIXTURE_CLASSIFICATIONS)[number];
 
 export type CapsuleFixtureValidationLayer =
-    | 'complete-contract'
-    | 'manifest'
-    | 'archive'
-    | 'manifest-signature'
-    | 'entry-commitment';
+    'complete-contract' | 'manifest' | 'archive' | 'manifest-signature' | 'entry-commitment';
 
 const VALIDATION_LAYERS: readonly CapsuleFixtureValidationLayer[] = [
     'complete-contract',

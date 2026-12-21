@@ -59,10 +59,7 @@ export interface RecoveryRandomSource {
 export class CreatorSigningKeyRecoveryError extends Error {
     public constructor(
         public readonly code:
-            | 'creation_failed'
-            | 'invalid_bundle'
-            | 'invalid_recovery_code'
-            | 'recovery_failed',
+            'creation_failed' | 'invalid_bundle' | 'invalid_recovery_code' | 'recovery_failed',
     ) {
         super(code);
         this.name = 'CreatorSigningKeyRecoveryError';

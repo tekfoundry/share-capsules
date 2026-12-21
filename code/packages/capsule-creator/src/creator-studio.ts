@@ -32,11 +32,7 @@ export interface CreatorSourcePicker<TSource extends LocalCreatorSource> {
 
 export interface CreatorStudioViewModel {
     readonly status:
-        | 'ready'
-        | 'choosing-file'
-        | 'validating-file'
-        | 'file-invalid'
-        | 'file-selected';
+        'ready' | 'choosing-file' | 'validating-file' | 'file-invalid' | 'file-selected';
     readonly title: string;
     readonly description?: string;
     readonly accessSummary: string;

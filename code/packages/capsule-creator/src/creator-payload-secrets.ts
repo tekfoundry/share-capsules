@@ -7,10 +7,7 @@ import {
 export class CreatorPayloadSecretsError extends Error {
     public constructor(
         public readonly code:
-            | 'content_key_in_use'
-            | 'destroyed'
-            | 'invalid_material'
-            | 'randomness_failed',
+            'content_key_in_use' | 'destroyed' | 'invalid_material' | 'randomness_failed',
     ) {
         super(code);
         this.name = 'CreatorPayloadSecretsError';

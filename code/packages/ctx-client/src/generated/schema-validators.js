@@ -205,18 +205,16 @@ function validate21(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'issuer' ||
-                    key0 === 'protocol_versions_supported' ||
-                    key0 === 'authorization_endpoint' ||
-                    key0 === 'ticket_redemption_endpoint' ||
-                    key0 === 'jwks_uri' ||
-                    key0 === 'ticket_types_supported' ||
-                    key0 === 'ticket_signing_alg_values_supported' ||
-                    key0 === 'dpop_signing_alg_values_supported'
-                )
-            ) {
+            if (!(
+                key0 === 'issuer' ||
+                key0 === 'protocol_versions_supported' ||
+                key0 === 'authorization_endpoint' ||
+                key0 === 'ticket_redemption_endpoint' ||
+                key0 === 'jwks_uri' ||
+                key0 === 'ticket_types_supported' ||
+                key0 === 'ticket_signing_alg_values_supported' ||
+                key0 === 'dpop_signing_alg_values_supported'
+            )) {
                 const err8 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -335,8 +333,8 @@ function validate21(
                 let i1 = data1.length;
                 let j0;
                 if (i1 > 1) {
-                    outer0: for (; i1--; ) {
-                        for (j0 = i1; j0--; ) {
+                    outer0: for (; i1--;) {
+                        for (j0 = i1; j0--;) {
                             if (func0(data1[i1], data1[j0])) {
                                 const err15 = {
                                     instancePath: instancePath + '/protocol_versions_supported',
@@ -609,8 +607,8 @@ function validate21(
                 let i3 = data6.length;
                 let j1;
                 if (i3 > 1) {
-                    outer1: for (; i3--; ) {
-                        for (j1 = i3; j1--; ) {
+                    outer1: for (; i3--;) {
+                        for (j1 = i3; j1--;) {
                             if (func0(data6[i3], data6[j1])) {
                                 const err31 = {
                                     instancePath: instancePath + '/ticket_types_supported',
@@ -692,8 +690,8 @@ function validate21(
                 let i5 = data8.length;
                 let j2;
                 if (i5 > 1) {
-                    outer2: for (; i5--; ) {
-                        for (j2 = i5; j2--; ) {
+                    outer2: for (; i5--;) {
+                        for (j2 = i5; j2--;) {
                             if (func0(data8[i5], data8[j2])) {
                                 const err35 = {
                                     instancePath:
@@ -776,8 +774,8 @@ function validate21(
                 let i7 = data10.length;
                 let j3;
                 if (i7 > 1) {
-                    outer3: for (; i7--; ) {
-                        for (j3 = i7; j3--; ) {
+                    outer3: for (; i7--;) {
+                        for (j3 = i7; j3--;) {
                             if (func0(data10[i7], data10[j3])) {
                                 const err39 = {
                                     instancePath:
@@ -969,15 +967,13 @@ function validate22(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'broker' ||
-                    key0 === 'protocol_versions_supported' ||
-                    key0 === 'key_release_endpoint' ||
-                    key0 === 'ticket_types_supported' ||
-                    key0 === 'cryptographic_suites_supported'
-                )
-            ) {
+            if (!(
+                key0 === 'broker' ||
+                key0 === 'protocol_versions_supported' ||
+                key0 === 'key_release_endpoint' ||
+                key0 === 'ticket_types_supported' ||
+                key0 === 'cryptographic_suites_supported'
+            )) {
                 const err5 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -1096,8 +1092,8 @@ function validate22(
                 let i1 = data1.length;
                 let j0;
                 if (i1 > 1) {
-                    outer0: for (; i1--; ) {
-                        for (j0 = i1; j0--; ) {
+                    outer0: for (; i1--;) {
+                        for (j0 = i1; j0--;) {
                             if (func0(data1[i1], data1[j0])) {
                                 const err12 = {
                                     instancePath: instancePath + '/protocol_versions_supported',
@@ -1242,8 +1238,8 @@ function validate22(
                 let i3 = data4.length;
                 let j1;
                 if (i3 > 1) {
-                    outer1: for (; i3--; ) {
-                        for (j1 = i3; j1--; ) {
+                    outer1: for (; i3--;) {
+                        for (j1 = i3; j1--;) {
                             if (func0(data4[i3], data4[j1])) {
                                 const err20 = {
                                     instancePath: instancePath + '/ticket_types_supported',
@@ -1323,8 +1319,8 @@ function validate22(
                 let i5 = data6.length;
                 let j2;
                 if (i5 > 1) {
-                    outer2: for (; i5--; ) {
-                        for (j2 = i5; j2--; ) {
+                    outer2: for (; i5--;) {
+                        for (j2 = i5; j2--;) {
                             if (func0(data6[i5], data6[j2])) {
                                 const err24 = {
                                     instancePath: instancePath + '/cryptographic_suites_supported',
@@ -1783,17 +1779,15 @@ function validate24(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'iss' ||
-                    key0 === 'aud' ||
-                    key0 === 'jti' ||
-                    key0 === 'iat' ||
-                    key0 === 'nbf' ||
-                    key0 === 'exp' ||
-                    key0 === 'ctx'
-                )
-            ) {
+            if (!(
+                key0 === 'iss' ||
+                key0 === 'aud' ||
+                key0 === 'jti' ||
+                key0 === 'iat' ||
+                key0 === 'nbf' ||
+                key0 === 'exp' ||
+                key0 === 'ctx'
+            )) {
                 const err7 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -2350,14 +2344,12 @@ function validate24(
                 }
                 if (data6.capsule_revision !== undefined) {
                     let data9 = data6.capsule_revision;
-                    if (
-                        !(
-                            typeof data9 == 'number' &&
-                            !(data9 % 1) &&
-                            !isNaN(data9) &&
-                            isFinite(data9)
-                        )
-                    ) {
+                    if (!(
+                        typeof data9 == 'number' &&
+                        !(data9 % 1) &&
+                        !isNaN(data9) &&
+                        isFinite(data9)
+                    )) {
                         const err41 = {
                             instancePath: instancePath + '/ctx/capsule_revision',
                             schemaPath: '#/properties/ctx/properties/capsule_revision/type',
@@ -3137,16 +3129,14 @@ function validate28(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'jti' ||
-                    key0 === 'htm' ||
-                    key0 === 'htu' ||
-                    key0 === 'iat' ||
-                    key0 === 'ath' ||
-                    key0 === 'nonce'
-                )
-            ) {
+            if (!(
+                key0 === 'jti' ||
+                key0 === 'htm' ||
+                key0 === 'htu' ||
+                key0 === 'iat' ||
+                key0 === 'ath' ||
+                key0 === 'nonce'
+            )) {
                 const err5 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -3729,16 +3719,14 @@ function validate31(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'jti' ||
-                    key0 === 'htm' ||
-                    key0 === 'htu' ||
-                    key0 === 'iat' ||
-                    key0 === 'tth' ||
-                    key0 === 'nonce'
-                )
-            ) {
+            if (!(
+                key0 === 'jti' ||
+                key0 === 'htm' ||
+                key0 === 'htu' ||
+                key0 === 'iat' ||
+                key0 === 'tth' ||
+                key0 === 'nonce'
+            )) {
                 const err5 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -4189,16 +4177,14 @@ function validate33(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'kty' ||
-                    key0 === 'crv' ||
-                    key0 === 'x' ||
-                    key0 === 'use' ||
-                    key0 === 'alg' ||
-                    key0 === 'kid'
-                )
-            ) {
+            if (!(
+                key0 === 'kty' ||
+                key0 === 'crv' ||
+                key0 === 'x' ||
+                key0 === 'use' ||
+                key0 === 'alg' ||
+                key0 === 'kid'
+            )) {
                 const err6 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -4663,16 +4649,14 @@ function validate35(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'type' ||
-                    key0 === 'version' ||
-                    key0 === 'ticket_jti' ||
-                    key0 === 'cryptographic_suite' ||
-                    key0 === 'enc' ||
-                    key0 === 'ciphertext'
-                )
-            ) {
+            if (!(
+                key0 === 'type' ||
+                key0 === 'version' ||
+                key0 === 'ticket_jti' ||
+                key0 === 'cryptographic_suite' ||
+                key0 === 'enc' ||
+                key0 === 'ciphertext'
+            )) {
                 const err6 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -5005,15 +4989,13 @@ function validate36(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'type' ||
-                    key0 === 'version' ||
-                    key0 === 'code' ||
-                    key0 === 'retryable' ||
-                    key0 === 'correlation_id'
-                )
-            ) {
+            if (!(
+                key0 === 'type' ||
+                key0 === 'version' ||
+                key0 === 'code' ||
+                key0 === 'retryable' ||
+                key0 === 'correlation_id'
+            )) {
                 const err4 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -5065,28 +5047,26 @@ function validate36(
         }
         if (data.code !== undefined) {
             let data2 = data.code;
-            if (
-                !(
-                    data2 === 'invalid_request' ||
-                    data2 === 'authentication_required' ||
-                    data2 === 'email_verification_required' ||
-                    data2 === 'account_unavailable' ||
-                    data2 === 'device_registration_required' ||
-                    data2 === 'consent_required' ||
-                    data2 === 'policy_unsatisfied' ||
-                    data2 === 'capsule_limit_reached' ||
-                    data2 === 'account_capsule_limit_reached' ||
-                    data2 === 'automation_risk_high' ||
-                    data2 === 'challenge_required' ||
-                    data2 === 'unsupported_contract' ||
-                    data2 === 'invalid_proof' ||
-                    data2 === 'invalid_ticket' ||
-                    data2 === 'ticket_expired' ||
-                    data2 === 'ticket_replayed' ||
-                    data2 === 'release_unavailable' ||
-                    data2 === 'temporarily_unavailable'
-                )
-            ) {
+            if (!(
+                data2 === 'invalid_request' ||
+                data2 === 'authentication_required' ||
+                data2 === 'email_verification_required' ||
+                data2 === 'account_unavailable' ||
+                data2 === 'device_registration_required' ||
+                data2 === 'consent_required' ||
+                data2 === 'policy_unsatisfied' ||
+                data2 === 'capsule_limit_reached' ||
+                data2 === 'account_capsule_limit_reached' ||
+                data2 === 'automation_risk_high' ||
+                data2 === 'challenge_required' ||
+                data2 === 'unsupported_contract' ||
+                data2 === 'invalid_proof' ||
+                data2 === 'invalid_ticket' ||
+                data2 === 'ticket_expired' ||
+                data2 === 'ticket_replayed' ||
+                data2 === 'release_unavailable' ||
+                data2 === 'temporarily_unavailable'
+            )) {
                 const err7 = {
                     instancePath: instancePath + '/code',
                     schemaPath: '#/properties/code/enum',

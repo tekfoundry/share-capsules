@@ -282,10 +282,7 @@ export class CreatorBrokerRegistrationClient {
         body: Readonly<Record<string, unknown>>,
         headers: Readonly<Record<string, string>>,
         errorCode:
-            | 'grant_failed'
-            | 'registration_failed'
-            | 'finalization_failed'
-            | 'cancellation_failed',
+            'grant_failed' | 'registration_failed' | 'finalization_failed' | 'cancellation_failed',
     ): Promise<JsonPostResponse> {
         try {
             return await this.transport.post(endpoint, body, headers);
@@ -396,9 +393,7 @@ function exactRecord(
     value: unknown,
     expectedKeys: readonly string[],
     errorCode:
-        | 'invalid_grant_response'
-        | 'invalid_registration_response'
-        | 'invalid_lifecycle_response',
+        'invalid_grant_response' | 'invalid_registration_response' | 'invalid_lifecycle_response',
 ): Record<string, unknown> {
     if (typeof value !== 'object' || value === null || Array.isArray(value)) {
         throw new CreatorBrokerRegistrationError(errorCode);

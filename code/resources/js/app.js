@@ -3,6 +3,7 @@ import {
     NotSupportedError,
     PasskeyExistsError,
     Passkeys,
+    UnexpectedResponseError,
     UserCancelledError,
 } from '@laravel/passkeys';
 import { initializeCapsuleCreatorHandoff } from './creator-studio.js';
@@ -59,6 +60,11 @@ const initializePasskeyLogin = () => {
                 const response = await Passkeys.verify();
                 window.location.assign(response.redirect ?? '/dashboard');
             } catch (error) {
+                if (error instanceof UnexpectedResponseError && error.redirected) {
+                    window.location.assign(error.url);
+                    return;
+                }
+
                 setStatus(container, messageFor(error), true);
             }
         });

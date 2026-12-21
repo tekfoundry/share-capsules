@@ -656,14 +656,12 @@ function validate20(
             errors++;
         }
         for (const key0 in data) {
-            if (
-                !(
-                    key0 === 'type' ||
-                    key0 === 'version' ||
-                    key0 === 'combiner' ||
-                    key0 === 'requirements'
-                )
-            ) {
+            if (!(
+                key0 === 'type' ||
+                key0 === 'version' ||
+                key0 === 'combiner' ||
+                key0 === 'requirements'
+            )) {
                 const err4 = {
                     instancePath,
                     schemaPath: '#/additionalProperties',
@@ -1251,13 +1249,11 @@ function validate20(
                                         errors++;
                                     }
                                     for (const key5 in data4) {
-                                        if (
-                                            !(
-                                                key5 === 'predicate' ||
-                                                key5 === 'not_before' ||
-                                                key5 === 'not_after'
-                                            )
-                                        ) {
+                                        if (!(
+                                            key5 === 'predicate' ||
+                                            key5 === 'not_before' ||
+                                            key5 === 'not_after'
+                                        )) {
                                             const err36 = {
                                                 instancePath: instancePath + '/requirements/' + i0,
                                                 schemaPath:
@@ -1570,9 +1566,9 @@ function validate20(
                                                     errors++;
                                                 }
                                                 for (const key6 in data4) {
-                                                    if (
-                                                        !(key6 === 'predicate' || key6 === 'issuer')
-                                                    ) {
+                                                    if (!(
+                                                        key6 === 'predicate' || key6 === 'issuer'
+                                                    )) {
                                                         const err47 = {
                                                             instancePath:
                                                                 instancePath +
@@ -2241,14 +2237,12 @@ function validate25(
                     errors++;
                 }
                 for (const key1 in data2) {
-                    if (
-                        !(
-                            key1 === 'id' ||
-                            key1 === 'revision' ||
-                            key1 === 'created_at' ||
-                            key1 === 'predecessor'
-                        )
-                    ) {
+                    if (!(
+                        key1 === 'id' ||
+                        key1 === 'revision' ||
+                        key1 === 'created_at' ||
+                        key1 === 'predecessor'
+                    )) {
                         const err15 = {
                             instancePath: instancePath + '/capsule',
                             schemaPath: '#/properties/capsule/additionalProperties',
@@ -2306,14 +2300,12 @@ function validate25(
                 }
                 if (data2.revision !== undefined) {
                     let data4 = data2.revision;
-                    if (
-                        !(
-                            typeof data4 == 'number' &&
-                            !(data4 % 1) &&
-                            !isNaN(data4) &&
-                            isFinite(data4)
-                        )
-                    ) {
+                    if (!(
+                        typeof data4 == 'number' &&
+                        !(data4 % 1) &&
+                        !isNaN(data4) &&
+                        isFinite(data4)
+                    )) {
                         const err18 = {
                             instancePath: instancePath + '/capsule/revision',
                             schemaPath: '#/properties/capsule/properties/revision/type',
@@ -2444,13 +2436,11 @@ function validate25(
                             errors++;
                         }
                         for (const key2 in data6) {
-                            if (
-                                !(
-                                    key2 === 'id' ||
-                                    key2 === 'revision' ||
-                                    key2 === 'manifest_sha256'
-                                )
-                            ) {
+                            if (!(
+                                key2 === 'id' ||
+                                key2 === 'revision' ||
+                                key2 === 'manifest_sha256'
+                            )) {
                                 const err26 = {
                                     instancePath: instancePath + '/capsule/predecessor',
                                     schemaPath:
@@ -2509,14 +2499,12 @@ function validate25(
                         }
                         if (data6.revision !== undefined) {
                             let data8 = data6.revision;
-                            if (
-                                !(
-                                    typeof data8 == 'number' &&
-                                    !(data8 % 1) &&
-                                    !isNaN(data8) &&
-                                    isFinite(data8)
-                                )
-                            ) {
+                            if (!(
+                                typeof data8 == 'number' &&
+                                !(data8 % 1) &&
+                                !isNaN(data8) &&
+                                isFinite(data8)
+                            )) {
                                 const err29 = {
                                     instancePath: instancePath + '/capsule/predecessor/revision',
                                     schemaPath:
@@ -3027,14 +3015,12 @@ function validate25(
                     errors++;
                 }
                 for (const key6 in data19) {
-                    if (
-                        !(
-                            key6 === 'title' ||
-                            key6 === 'description' ||
-                            key6 === 'creator_display_name' ||
-                            key6 === 'original_filename'
-                        )
-                    ) {
+                    if (!(
+                        key6 === 'title' ||
+                        key6 === 'description' ||
+                        key6 === 'creator_display_name' ||
+                        key6 === 'original_filename'
+                    )) {
                         const err59 = {
                             instancePath: instancePath + '/description',
                             schemaPath: '#/properties/description/additionalProperties',
@@ -3721,13 +3707,11 @@ function validate25(
                         }
                         if (data28.media_type !== undefined) {
                             let data31 = data28.media_type;
-                            if (
-                                !(
-                                    data31 === 'image/jpeg' ||
-                                    data31 === 'image/png' ||
-                                    data31 === 'image/webp'
-                                )
-                            ) {
+                            if (!(
+                                data31 === 'image/jpeg' ||
+                                data31 === 'image/png' ||
+                                data31 === 'image/webp'
+                            )) {
                                 const err99 = {
                                     instancePath: instancePath + '/payloads/' + i0 + '/media_type',
                                     schemaPath:
@@ -3750,14 +3734,12 @@ function validate25(
                         }
                         if (data28.plaintext_size !== undefined) {
                             let data32 = data28.plaintext_size;
-                            if (
-                                !(
-                                    typeof data32 == 'number' &&
-                                    !(data32 % 1) &&
-                                    !isNaN(data32) &&
-                                    isFinite(data32)
-                                )
-                            ) {
+                            if (!(
+                                typeof data32 == 'number' &&
+                                !(data32 % 1) &&
+                                !isNaN(data32) &&
+                                isFinite(data32)
+                            )) {
                                 const err100 = {
                                     instancePath:
                                         instancePath + '/payloads/' + i0 + '/plaintext_size',
@@ -3813,14 +3795,12 @@ function validate25(
                         }
                         if (data28.ciphertext_size !== undefined) {
                             let data33 = data28.ciphertext_size;
-                            if (
-                                !(
-                                    typeof data33 == 'number' &&
-                                    !(data33 % 1) &&
-                                    !isNaN(data33) &&
-                                    isFinite(data33)
-                                )
-                            ) {
+                            if (!(
+                                typeof data33 == 'number' &&
+                                !(data33 % 1) &&
+                                !isNaN(data33) &&
+                                isFinite(data33)
+                            )) {
                                 const err103 = {
                                     instancePath:
                                         instancePath + '/payloads/' + i0 + '/ciphertext_size',
@@ -4358,13 +4338,11 @@ function validate25(
                                     errors++;
                                 }
                                 for (const key11 in data41) {
-                                    if (
-                                        !(
-                                            key11 === 'width' ||
-                                            key11 === 'height' ||
-                                            key11 === 'pixel_count'
-                                        )
-                                    ) {
+                                    if (!(
+                                        key11 === 'width' ||
+                                        key11 === 'height' ||
+                                        key11 === 'pixel_count'
+                                    )) {
                                         const err130 = {
                                             instancePath:
                                                 instancePath +
@@ -4387,14 +4365,12 @@ function validate25(
                                 }
                                 if (data41.width !== undefined) {
                                     let data42 = data41.width;
-                                    if (
-                                        !(
-                                            typeof data42 == 'number' &&
-                                            !(data42 % 1) &&
-                                            !isNaN(data42) &&
-                                            isFinite(data42)
-                                        )
-                                    ) {
+                                    if (!(
+                                        typeof data42 == 'number' &&
+                                        !(data42 % 1) &&
+                                        !isNaN(data42) &&
+                                        isFinite(data42)
+                                    )) {
                                         const err131 = {
                                             instancePath:
                                                 instancePath +
@@ -4459,14 +4435,12 @@ function validate25(
                                 }
                                 if (data41.height !== undefined) {
                                     let data43 = data41.height;
-                                    if (
-                                        !(
-                                            typeof data43 == 'number' &&
-                                            !(data43 % 1) &&
-                                            !isNaN(data43) &&
-                                            isFinite(data43)
-                                        )
-                                    ) {
+                                    if (!(
+                                        typeof data43 == 'number' &&
+                                        !(data43 % 1) &&
+                                        !isNaN(data43) &&
+                                        isFinite(data43)
+                                    )) {
                                         const err134 = {
                                             instancePath:
                                                 instancePath +
@@ -4531,14 +4505,12 @@ function validate25(
                                 }
                                 if (data41.pixel_count !== undefined) {
                                     let data44 = data41.pixel_count;
-                                    if (
-                                        !(
-                                            typeof data44 == 'number' &&
-                                            !(data44 % 1) &&
-                                            !isNaN(data44) &&
-                                            isFinite(data44)
-                                        )
-                                    ) {
+                                    if (!(
+                                        typeof data44 == 'number' &&
+                                        !(data44 % 1) &&
+                                        !isNaN(data44) &&
+                                        isFinite(data44)
+                                    )) {
                                         const err137 = {
                                             instancePath:
                                                 instancePath +
