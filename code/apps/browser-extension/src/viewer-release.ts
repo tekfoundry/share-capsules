@@ -1,6 +1,6 @@
 export const VIEWER_RELEASE = Object.freeze({
     name: 'share-capsules-chromium-extension',
-    version: '0.1.4',
+    version: '0.1.5',
     browserFamily: 'Chrome',
     browserMajor: 149,
 });
